@@ -1,0 +1,21 @@
+{
+  "year": 2027,
+  "source": {
+    "name": "国务院办公厅关于2027年部分节假日安排的通知（国办发明电〔2026〕10号）",
+    "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm"
+  },
+  "days": [
+    { "name": "元旦", "type": "holiday", "range": ["2027-01-01", "2027-01-03"] },
+    { "name": "春节", "type": "workingday", "range": ["2027-01-31"] },
+    { "name": "春节", "type": "holiday", "range": ["2027-02-05", "2027-02-13"] },
+    { "name": "春节", "type": "workingday", "range": ["2027-02-14"] },
+    { "name": "清明节", "type": "holiday", "range": ["2027-04-03", "2027-04-05"] },
+    { "name": "劳动节", "type": "holiday", "range": ["2027-05-01", "2027-05-05"] },
+    { "name": "劳动节", "type": "workingday", "range": ["2027-05-08"] },
+    { "name": "端午节", "type": "holiday", "range": ["2027-06-09"] },
+    { "name": "中秋节", "type": "holiday", "range": ["2027-09-15"] },
+    { "name": "国庆节", "type": "workingday", "range": ["2027-09-26"] },
+    { "name": "国庆节", "type": "holiday", "range": ["2027-10-01", "2027-10-07"] },
+    { "name": "国庆节", "type": "workingday", "range": ["2027-10-09"] }
+  ]
+}

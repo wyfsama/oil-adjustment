@@ -1,0 +1,71 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
+import { describe, expect, it } from "vitest";
+import { buildCalendar } from "../scripts/build-calendar";
+import { buildIcs } from "../src/ics";
+import { buildHolidayCalendar, isWorkday } from "../src/generate";
+import type { CalendarData } from "../src/types";
+
+const ROOT = path.resolve(__dirname, "..");
+
+describe("窗口推算", () => {
+  it("重新推算的结果与 data/calendar.json 一致", () => {
+    const stored = JSON.parse(readFileSync(path.join(ROOT, "data/calendar.json"), "utf8")) as CalendarData;
+    expect(buildCalendar()).toEqual(stored);
+  });
+
+  it("调休上班的周末算工作日，工作日放假不算", () => {
+    const h2026 = JSON.parse(readFileSync(path.join(ROOT, "data/holidays/2026.json"), "utf8"));
+    const cal = buildHolidayCalendar([h2026]);
+    expect(isWorkday("2026-01-04", cal)).toBe(true); // 周日，元旦调休上班
+    expect(isWorkday("2026-01-02", cal)).toBe(false); // 周五，元旦放假
+    expect(isWorkday("2026-02-14", cal)).toBe(true); // 周六，春节调休上班
+    expect(isWorkday("2026-10-01", cal)).toBe(false);
+    expect(isWorkday("2026-10-10", cal)).toBe(true); // 周六，国庆调休上班
+  });
+
+  it("跨春节、国庆的窗口间隔符合节假日安排", () => {
+    const dates = buildCalendar().windows.map((w) => w.date);
+    // 2026 春节 2/15–2/23 放假：2/3 → 2/24
+    expect(dates).toContain("2026-02-03");
+    expect(dates).toContain("2026-02-24");
+    // 2026 国庆 10/1–10/7 放假：9/24 → 10/15
+    expect(dates).toContain("2026-09-24");
+    expect(dates).toContain("2026-10-15");
+  });
+});
+
+describe("ics", () => {
+  const calendar = buildCalendar();
+  const ics = buildIcs(calendar);
+  const unfolded = ics.replace(/\r\n /g, "");
+
+  it("与 data/adjustments.ics 一致", () => {
+    expect(readFileSync(path.join(ROOT, "data/adjustments.ics"), "utf8")).toBe(ics);
+  });
+
+  it("每个窗口一个全天事件", () => {
+    expect(unfolded.match(/BEGIN:VEVENT/g)).toHaveLength(calendar.windows.length);
+    expect(unfolded).toContain("DTSTART;VALUE=DATE:20260106");
+  });
+
+  it("区分公告确认不作调整、公告确认调整、未核对", () => {
+    const event = (uid: string) => {
+      const start = unfolded.indexOf(`UID:oil-window-${uid}@`);
+      return unfolded.slice(start, unfolded.indexOf("END:VEVENT", start));
+    };
+    expect(event("20260106")).toContain("SUMMARY:成品油调价窗口（公告确认不作调整）");
+    expect(event("20260106")).toContain("CATEGORIES:成品油调价窗口,公告确认不作调整");
+    expect(event("20260120")).toContain("SUMMARY:成品油调价窗口（公告确认调整）");
+    const unverified = event("20261210");
+    expect(unverified).toContain("SUMMARY:成品油调价窗口（未核对公告）");
+    expect(unverified).not.toContain("URL:");
+  });
+
+  it("每行不超过 75 字节，使用 CRLF", () => {
+    for (const line of ics.split("\r\n")) {
+      expect(new TextEncoder().encode(line).length).toBeLessThanOrEqual(75);
+    }
+    expect(ics.includes("\n") && !ics.replace(/\r\n/g, "").includes("\n")).toBe(true);
+  });
+});

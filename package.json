@@ -1,0 +1,64 @@
+{
+  "name": "chinese-oil-adjustment",
+  "version": "0.1.0",
+  "description": "中国成品油调价窗口日历：判断某天是不是调价窗口、下一个窗口是哪天、公告是调整还是不作调整，附国家发改委公告链接，提供 JSON 和 iCal。",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/esm/index.mjs",
+  "types": "./dist/types/src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/types/src/index.d.ts",
+        "default": "./dist/esm/index.mjs"
+      },
+      "require": {
+        "types": "./dist/types/src/index.d.ts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    },
+    "./calendar.json": "./data/calendar.json",
+    "./adjustments.ics": "./data/adjustments.ics"
+  },
+  "files": [
+    "dist",
+    "data/calendar.json",
+    "data/adjustments.ics",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build:data": "tsx scripts/build-calendar.ts && tsx scripts/build-ics.ts",
+    "build": "npm run build:data && tsup && tsc -p tsconfig.build.json",
+    "sync:ndrc": "tsx scripts/sync-ndrc.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "成品油",
+    "油价",
+    "调价窗口",
+    "中国",
+    "日历",
+    "ical"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wyfsama/oil-adjustment.git"
+  },
+  "homepage": "https://github.com/wyfsama/oil-adjustment#readme",
+  "bugs": {
+    "url": "https://github.com/wyfsama/oil-adjustment/issues"
+  }
+}

@@ -1,0 +1,1007 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//chinese-oil-adjustment//CN Oil Price Adjustment Windows//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中国成品油调价窗口
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:国内成品油每 10 个工作日一个调价窗口。窗口
+ 日不代表一定涨价或降价，是否调整以国家发改委公告
+ 为准。
+BEGIN:VEVENT
+UID:oil-window-20250102@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250102
+DTEND;VALUE=DATE:20250103
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 1 个调价窗口。\n窗口日 24 时（2025-01-03
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2025年1月2日国内成品油
+ 价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202501/t20250102_1395423.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250116@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250116
+DTEND;VALUE=DATE:20250117
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 2 个调价窗口。\n窗口日 24 时（2025-01-17
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2025年1月16日国内成品
+ 油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202501/t20250116_1395727.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250206@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:成品油调价窗口（公告确认不作调整）
+DESCRIPTION:2025 年第 3 个调价窗口。\n窗口日 24 时（2025-02-07
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认不作调整。\n国家发改委公告：2025年2月6日国内成
+ 品油价格按机制不作调整
+CATEGORIES:成品油调价窗口,公告确认不作调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202502/t20250206_1396007.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250219@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250219
+DTEND;VALUE=DATE:20250220
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 4 个调价窗口。\n窗口日 24 时（2025-02-20
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2025年2月19日国内成品
+ 油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202502/t20250219_1396225.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250305@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 5 个调价窗口。\n窗口日 24 时（2025-03-06
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2025年3月5日国内成品油
+ 价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202503/t20250305_1396430.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250319@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250319
+DTEND;VALUE=DATE:20250320
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 6 个调价窗口。\n窗口日 24 时（2025-03-20
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2025年3月19日国内成品
+ 油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202503/t20250319_1396715.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250402@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 7 个调价窗口。\n窗口日 24 时（2025-04-03
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2025年4月2日国内成品油
+ 价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250402_1396996.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250417@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250417
+DTEND;VALUE=DATE:20250418
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 8 个调价窗口。\n窗口日 24 时（2025-04-18
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2025年4月17日国内成品
+ 油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250417_1397240.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250430@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250430
+DTEND;VALUE=DATE:20250501
+SUMMARY:成品油调价窗口（公告确认不作调整）
+DESCRIPTION:2025 年第 9 个调价窗口。\n窗口日 24 时（2025-05-01
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认不作调整。\n国家发改委公告：2025年4月30日国内
+ 成品油价格按机制不作调整
+CATEGORIES:成品油调价窗口,公告确认不作调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250430_1397516.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250519@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250519
+DTEND;VALUE=DATE:20250520
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 10 个调价窗口。\n窗口日 24 时（2025-05-2
+ 0T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年5月19日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202505/t20250519_1397793.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250603@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250603
+DTEND;VALUE=DATE:20250604
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 11 个调价窗口。\n窗口日 24 时（2025-06-0
+ 4T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年6月3日国内成品
+ 油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202506/t20250603_1398198.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250617@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250618
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 12 个调价窗口。\n窗口日 24 时（2025-06-1
+ 8T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年6月17日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202506/t20250617_1398486.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250701@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250701
+DTEND;VALUE=DATE:20250702
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 13 个调价窗口。\n窗口日 24 时（2025-07-0
+ 2T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年7月1日国内成品
+ 油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250701_1398919.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250715@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250715
+DTEND;VALUE=DATE:20250716
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 14 个调价窗口。\n窗口日 24 时（2025-07-1
+ 6T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年7月15日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250715_1399195.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250729@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250729
+DTEND;VALUE=DATE:20250730
+SUMMARY:成品油调价窗口（公告确认不作调整）
+DESCRIPTION:2025 年第 15 个调价窗口。\n窗口日 24 时（2025-07-3
+ 0T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认不作调整。\n国家发改委公告：2025年7月29日国
+ 内成品油价格按机制不作调整
+CATEGORIES:成品油调价窗口,公告确认不作调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250729_1399467.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250812@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250812
+DTEND;VALUE=DATE:20250813
+SUMMARY:成品油调价窗口（公告确认不作调整）
+DESCRIPTION:2025 年第 16 个调价窗口。\n窗口日 24 时（2025-08-1
+ 3T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认不作调整。\n国家发改委公告：2025年8月12日国
+ 内成品油价格按机制不作调整
+CATEGORIES:成品油调价窗口,公告确认不作调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202508/t20250812_1399754.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250826@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 17 个调价窗口。\n窗口日 24 时（2025-08-2
+ 7T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年8月26日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202508/t20250826_1400056.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250909@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250909
+DTEND;VALUE=DATE:20250910
+SUMMARY:成品油调价窗口（公告确认不作调整）
+DESCRIPTION:2025 年第 18 个调价窗口。\n窗口日 24 时（2025-09-1
+ 0T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认不作调整。\n国家发改委公告：2025年9月9日国内
+ 成品油价格按机制不作调整
+CATEGORIES:成品油调价窗口,公告确认不作调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202509/t20250909_1400343.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20250923@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:成品油调价窗口（公告确认不作调整）
+DESCRIPTION:2025 年第 19 个调价窗口。\n窗口日 24 时（2025-09-2
+ 4T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认不作调整。\n国家发改委公告：2025年9月23日国
+ 内成品油价格按机制不作调整
+CATEGORIES:成品油调价窗口,公告确认不作调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202509/t20250923_1400624.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20251013@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20251013
+DTEND;VALUE=DATE:20251014
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 20 个调价窗口。\n窗口日 24 时（2025-10-1
+ 4T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年10月13日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202510/t20251013_1400937.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20251027@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20251027
+DTEND;VALUE=DATE:20251028
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 21 个调价窗口。\n窗口日 24 时（2025-10-2
+ 8T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年10月27日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202510/t20251027_1401193.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20251110@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20251110
+DTEND;VALUE=DATE:20251111
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 22 个调价窗口。\n窗口日 24 时（2025-11-1
+ 1T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年11月10日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202511/t20251110_1401464.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20251124@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20251124
+DTEND;VALUE=DATE:20251125
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 23 个调价窗口。\n窗口日 24 时（2025-11-2
+ 5T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年11月24日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202511/t20251124_1401864.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20251208@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20251208
+DTEND;VALUE=DATE:20251209
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 24 个调价窗口。\n窗口日 24 时（2025-12-0
+ 9T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年12月8日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251208_1402287.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20251222@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20251222
+DTEND;VALUE=DATE:20251223
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2025 年第 25 个调价窗口。\n窗口日 24 时（2025-12-2
+ 3T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2025年12月22日国内成
+ 品油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251222_1402523.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260106@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+SUMMARY:成品油调价窗口（公告确认不作调整）
+DESCRIPTION:2026 年第 1 个调价窗口。\n窗口日 24 时（2026-01-07
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认不作调整。\n国家发改委公告：2026年1月6日国内成
+ 品油价格按机制不作调整
+CATEGORIES:成品油调价窗口,公告确认不作调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202601/t20260106_1403050.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260120@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 2 个调价窗口。\n窗口日 24 时（2026-01-21
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2026年1月20日国内成品
+ 油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202601/t20260120_1403319.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260203@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 3 个调价窗口。\n窗口日 24 时（2026-02-04
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2026年2月3日国内成品油
+ 价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202602/t20260203_1403566.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260224@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260224
+DTEND;VALUE=DATE:20260225
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 4 个调价窗口。\n窗口日 24 时（2026-02-25
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2026年2月24日国内成品
+ 油价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202602/t20260224_1403852.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260309@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 5 个调价窗口。\n窗口日 24 时（2026-03-10
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2026年3月9日国内成品油
+ 价格按机制调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202603/t20260309_1404075.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260323@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260323
+DTEND;VALUE=DATE:20260324
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 6 个调价窗口。\n窗口日 24 时（2026-03-24
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2026年3月23日国内成品
+ 油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202603/t20260323_1404295.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260407@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 7 个调价窗口。\n窗口日 24 时（2026-04-08
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2026年4月7日国家继续实
+ 施调控，成品油价格适当调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202604/t20260407_1404528.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260421@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 8 个调价窗口。\n窗口日 24 时（2026-04-22
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2026年4月21日国内成品
+ 油价格下调
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202604/t20260421_1404789.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260508@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 9 个调价窗口。\n窗口日 24 时（2026-05-09
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：公
+ 告确认调整。\n国家发改委公告：2026年5月8日国内成品油
+ 价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202605/t20260508_1405100.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260521@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 10 个调价窗口。\n窗口日 24 时（2026-05-2
+ 2T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年5月21日国内成
+ 品油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202605/t20260521_1405346.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260604@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 11 个调价窗口。\n窗口日 24 时（2026-06-0
+ 5T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年6月4日国内成品
+ 油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202606/t20260604_1405695.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260618@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 12 个调价窗口。\n窗口日 24 时（2026-06-1
+ 9T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年6月18日国内成
+ 品油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202606/t20260618_1405957.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260703@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 13 个调价窗口。\n窗口日 24 时（2026-07-0
+ 4T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年7月3日国内成品
+ 油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260703_1406245.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260717@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 14 个调价窗口。\n窗口日 24 时（2026-07-1
+ 8T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年7月17日国内成
+ 品油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260717_1406559.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260731@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 15 个调价窗口。\n窗口日 24 时（2026-08-0
+ 1T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年7月31日国内成
+ 品油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260731_1406853.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260814@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 16 个调价窗口。\n窗口日 24 时（2026-08-1
+ 5T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年8月14日国内成
+ 品油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260814_1406999.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260828@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 17 个调价窗口。\n窗口日 24 时（2026-08-2
+ 9T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年8月28日国内成
+ 品油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260828_1407254.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260911@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 18 个调价窗口。\n窗口日 24 时（2026-09-1
+ 2T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年9月11日国家对
+ 成品油价格实施调控
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260911_1407564.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20260924@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 19 个调价窗口。\n窗口日 24 时（2026-09-2
+ 5T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年9月24日国家继
+ 续实施调控，成品油价格适当调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260924_1407824.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20261015@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:成品油调价窗口（公告确认不作调整）
+DESCRIPTION:2026 年第 20 个调价窗口。\n窗口日 24 时（2026-10-1
+ 6T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认不作调整。\n国家发改委公告：2026年10月15日国
+ 内成品油价格不作调整
+CATEGORIES:成品油调价窗口,公告确认不作调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202610/t20261015_1408170.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20261029@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 21 个调价窗口。\n窗口日 24 时（2026-10-3
+ 0T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年10月29日国家再
+ 次实施调控，成品油价格适当调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202610/t20261029_1408449.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20261112@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 22 个调价窗口。\n窗口日 24 时（2026-11-1
+ 3T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年11月12日国内成
+ 品油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261112_1408795.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20261126@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:成品油调价窗口（公告确认调整）
+DESCRIPTION:2026 年第 23 个调价窗口。\n窗口日 24 时（2026-11-2
+ 7T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 公告确认调整。\n国家发改委公告：2026年11月26日国内成
+ 品油价格调整
+CATEGORIES:成品油调价窗口,公告确认调整
+TRANSP:TRANSPARENT
+URL:https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261126_1409082.html
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20261210@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2026 年第 24 个调价窗口。\n窗口日 24 时（2026-12-1
+ 1T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20261224@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2026 年第 25 个调价窗口。\n窗口日 24 时（2026-12-2
+ 5T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270108@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 1 个调价窗口。\n窗口日 24 时（2027-01-09
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：未
+ 核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270122@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 2 个调价窗口。\n窗口日 24 时（2027-01-23
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：未
+ 核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270204@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 3 个调价窗口。\n窗口日 24 时（2027-02-05
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：未
+ 核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270225@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 4 个调价窗口。\n窗口日 24 时（2027-02-26
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：未
+ 核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270311@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 5 个调价窗口。\n窗口日 24 时（2027-03-12
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：未
+ 核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270325@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 6 个调价窗口。\n窗口日 24 时（2027-03-26
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：未
+ 核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270409@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 7 个调价窗口。\n窗口日 24 时（2027-04-10
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：未
+ 核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270423@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 8 个调价窗口。\n窗口日 24 时（2027-04-24
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：未
+ 核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270511@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 9 个调价窗口。\n窗口日 24 时（2027-05-12
+ T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：未
+ 核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270525@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 10 个调价窗口。\n窗口日 24 时（2027-05-2
+ 6T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270608@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 11 个调价窗口。\n窗口日 24 时（2027-06-0
+ 9T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270623@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 12 个调价窗口。\n窗口日 24 时（2027-06-2
+ 4T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270707@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 13 个调价窗口。\n窗口日 24 时（2027-07-0
+ 8T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270721@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 14 个调价窗口。\n窗口日 24 时（2027-07-2
+ 2T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270804@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 15 个调价窗口。\n窗口日 24 时（2027-08-0
+ 5T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270818@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 16 个调价窗口。\n窗口日 24 时（2027-08-1
+ 9T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270901@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 17 个调价窗口。\n窗口日 24 时（2027-09-0
+ 2T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270916@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 18 个调价窗口。\n窗口日 24 时（2027-09-1
+ 7T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20270929@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 19 个调价窗口。\n窗口日 24 时（2027-09-3
+ 0T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20271019@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 20 个调价窗口。\n窗口日 24 时（2027-10-2
+ 0T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20271102@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 21 个调价窗口。\n窗口日 24 时（2027-11-0
+ 3T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20271116@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 22 个调价窗口。\n窗口日 24 时（2027-11-1
+ 7T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20271130@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 23 个调价窗口。\n窗口日 24 时（2027-12-0
+ 1T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20271214@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 24 个调价窗口。\n窗口日 24 时（2027-12-1
+ 5T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oil-window-20271228@chinese-oil-adjustment
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:成品油调价窗口（未核对公告）
+DESCRIPTION:2027 年第 25 个调价窗口。\n窗口日 24 时（2027-12-2
+ 9T00:00:00+08:00）为公告中的调价生效时间。\n公告结果：
+ 未核对公告。\n尚未找到国家发改委公告，结果待核对。
+CATEGORIES:成品油调价窗口,未核对公告
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
