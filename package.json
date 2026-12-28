@@ -1,7 +1,7 @@
 {
   "name": "chinese-oil-adjustment",
   "version": "0.1.0",
-  "description": "中国成品油调价窗口日历：判断某天是不是调价窗口、下一个窗口是哪天、公告是调整还是不作调整，附国家发改委公告链接，提供 JSON 和 iCal。",
+  "description": "中国成品油调价窗口与加油时机：查询各地最高零售限价，判断某天是不是调价窗口、公告是上调下调还是不作调整，并提供 JSON、iCal 和查询页。",
   "license": "MIT",
   "type": "module",
   "main": "./dist/cjs/index.cjs",
