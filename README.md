@@ -94,7 +94,7 @@ getWindowDetail("2026-01-07");          // null         不是调价窗口
 | 文件 | 说明 |
 | --- | --- |
 | [`data/calendar.json`](data/calendar.json) | 全部窗口：日期、年内序号、`outcome`、`verified`、发改委公告标题和链接、规则说明、数据来源 |
-| [`data/adjustments.ics`](data/adjustments.ics) | iCal 日历。窗口日写明上调、下调或不作调整，并提示 24 时前或零点后加油；调价生效另有零点提醒。仓库目前是私有的，GitHub raw 订阅地址无法公开访问，请下载该文件导入日历，或使用 `web/` 页面里的下载按钮。 |
+| [`data/adjustments.ics`](data/adjustments.ics) | iCal 日历。窗口日写明上调、下调或不作调整，并提示 24 时前或零点后加油；调价生效另有零点提醒。订阅地址：`https://raw.githubusercontent.com/wyfsama/oil-adjustment/main/data/adjustments.ics`。也可以下载该文件导入日历，或使用 `web/` 页面里的下载按钮。 |
 | [`data/price-changes.json`](data/price-changes.json) | 已核对窗口的全国汽、柴油标准品调价幅度，从发改委公告正文解析 |
 | [`data/retail-prices.json`](data/retail-prices.json) | 最近一轮已生效的 31 个省级地区 92/95 号汽油和 0 号柴油最高零售限价 |
 | [`web/`](web/) | 油价与加油时机页面：选省份后显示当前限价、下次窗口和是否值得现在加油 |
