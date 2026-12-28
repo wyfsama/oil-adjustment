@@ -1003,7 +1003,7 @@ var retail_prices_default = {
     { id: "jilin", name: "\u5409\u6797", centsPerLiter: { "92": 776, "95": 837, "0": 737 }, source: "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
     { id: "heilongjiang", name: "\u9ED1\u9F99\u6C5F", centsPerLiter: { "92": 782, "95": 835, "0": 730 }, source: "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
     { id: "shanghai", name: "\u4E0A\u6D77", centsPerLiter: { "92": 776, "95": 826, "0": 744 }, source: "https://www.shanghai.gov.cn/nw17239/20261225/eae2352360264713a806cbb8fdce5359.html" },
-    { id: "jiangsu", name: "\u6C5F\u82CF", centsPerLiter: { "92": 777, "95": 826, "0": 742 }, source: "https://fg.suzhou.gov.cn/szfgw/ggl/202612/f91f8c96d2b5431c9d5f22cbb8d2ceb3.shtml" },
+    { id: "jiangsu", name: "\u6C5F\u82CF", centsPerLiter: { "92": 777, "95": 826, "0": 742 }, previousCentsPerLiter: { "92": 799, "95": 849, "0": 765 }, source: "https://fg.suzhou.gov.cn/szfgw/ggl/202612/f91f8c96d2b5431c9d5f22cbb8d2ceb3.shtml", previousSource: "http://fg.suzhou.gov.cn/szfgw/ggl/202611/ece9fd82cb0641f2a9610b99c299a854.shtml" },
     { id: "zhejiang", name: "\u6D59\u6C5F", centsPerLiter: { "92": 777, "95": 826, "0": 744 }, source: "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
     { id: "anhui", name: "\u5B89\u5FBD", centsPerLiter: { "92": 775, "95": 829, "0": 749 }, source: "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
     { id: "fujian", name: "\u798F\u5EFA", centsPerLiter: { "92": 776, "95": 829, "0": 745 }, source: "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
