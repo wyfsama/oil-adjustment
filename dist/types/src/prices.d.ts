@@ -5,7 +5,10 @@ export interface ProvincePrice {
     id: string;
     name: string;
     centsPerLiter: Record<FuelGrade, number>;
+    /** 本轮生效前仍在执行的最高零售限价。没有核对到当地上一轮升价时省略。 */
+    previousCentsPerLiter?: Record<FuelGrade, number>;
     source: string;
+    previousSource?: string;
     zoneNote?: string;
 }
 export interface RetailPriceTable {

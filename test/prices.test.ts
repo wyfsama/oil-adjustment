@@ -29,6 +29,11 @@ describe("零售限价和加油建议", () => {
       "95": 830,
       "0": 750,
     });
+    expect(getRetailPrice("jiangsu", new Date("2026-12-28T04:00:00Z"))?.previousCentsPerLiter).toEqual({
+      "92": 799,
+      "95": 849,
+      "0": 765,
+    });
     expect(getRetailPrice("beijing", new Date("2026-12-24T15:00:00Z"))).toBeNull();
   });
 

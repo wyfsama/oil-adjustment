@@ -1463,7 +1463,13 @@
           "92": 777,
           "95": 826
         },
-        "source": "https://fg.suzhou.gov.cn/szfgw/ggl/202612/f91f8c96d2b5431c9d5f22cbb8d2ceb3.shtml"
+        "previousCentsPerLiter": {
+          "0": 765,
+          "92": 799,
+          "95": 849
+        },
+        "source": "https://fg.suzhou.gov.cn/szfgw/ggl/202612/f91f8c96d2b5431c9d5f22cbb8d2ceb3.shtml",
+        "previousSource": "http://fg.suzhou.gov.cn/szfgw/ggl/202611/ece9fd82cb0641f2a9610b99c299a854.shtml"
       },
       {
         "id": "zhejiang",
