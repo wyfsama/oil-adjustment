@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>油价与加油时机</title>
+    <meta name="description" content="查看当地最高零售油价，并根据已公布的调价结果判断现在加油是否划算。" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231c1915'/><text x='16' y='22' text-anchor='middle' font-size='16' fill='white'>油</text></svg>" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">最高零售限价 · 北京时间</p>
+        <h1>油价与加油时机</h1>
+        <p class="lede">先选省份，再看当前限价。调价结果没公布前，不预测涨跌。</p>
+      </header>
+
+      <section class="panel controls">
+        <label>
+          省份
+          <select id="province"></select>
+        </label>
+        <label>
+          油号
+          <select id="grade">
+            <option value="92">92 号汽油</option>
+            <option value="95">95 号汽油</option>
+            <option value="0">0 号柴油</option>
+          </select>
+        </label>
+        <label>
+          加油升数
+          <input id="liters" type="number" min="1" step="1" value="50" />
+        </label>
+      </section>
+
+      <section class="panel price" id="price-card" hidden>
+        <p class="label" id="price-label">当前最高零售限价</p>
+        <p class="amount"><span id="price-value">--</span><small>元/升</small></p>
+        <p class="sub" id="price-sub"></p>
+      </section>
+
+      <section class="panel advice" id="advice-card" hidden>
+        <p class="label">现在加划算吗</p>
+        <h2 id="advice-title"></h2>
+        <p id="advice-detail"></p>
+      </section>
+
+      <section class="panel">
+        <p class="label">调价节奏</p>
+        <ol class="timeline" id="timeline"></ol>
+      </section>
+
+      <section class="panel">
+        <p class="label">导入日历</p>
+        <p>仓库是私有的，原来的 GitHub 订阅地址打不开。请下载下面的日历文件，在手机日历里选择导入。文件里写明了上调、下调和不作调整，以及 24 时前后怎么加油。</p>
+        <div class="actions">
+          <a class="button" id="download-ics" href="./adjustments.ics" download="adjustments.ics">下载日历文件</a>
+        </div>
+        <p class="hint">iPhone：用 Safari 打开本页后点下载，再选择添加到日历。导入后若仍显示旧的“未核对”，删掉旧日历再导一次。</p>
+      </section>
+
+      <section class="panel">
+        <p class="label">各地 92 号限价</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>地区</th><th>92 号</th><th>95 号</th><th>0 号柴油</th></tr>
+            </thead>
+            <tbody id="price-table"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer>
+        <p id="source-note"></p>
+      </footer>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

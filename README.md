@@ -1,8 +1,8 @@
 # chinese-oil-adjustment
 
-查询中国成品油调价窗口：某天是不是调价窗口、下一个窗口是哪天、这个窗口的国家发改委公告是“调整”还是“不作调整”，并附公告链接；同时提供 `calendar.json` 和可订阅的 `adjustments.ics`。
+查询中国成品油调价窗口和最近一轮各地最高零售限价：某天是不是调价窗口、公告是上调、下调还是不作调整，以及现在加油是否划算。同时提供 `calendar.json`、可导入的 `adjustments.ics` 和 `web/` 查询页。
 
-> 窗口日只表示这一天是调价窗口，**不表示当天一定涨价或降价**。是否调整、调多少，以国家发改委公告为准。本库不提供各省油价。
+> 窗口日只表示这一天是调价窗口，**不表示当天一定涨价或降价**。是否调整、调多少，以国家发改委公告为准。升价目前收录最近一轮已生效的各地最高零售限价，不是加油站成交价。
 
 ## 安装
 
@@ -93,7 +93,10 @@ getWindowDetail("2026-01-07");          // null         不是调价窗口
 | 文件 | 说明 |
 | --- | --- |
 | [`data/calendar.json`](data/calendar.json) | 全部窗口：日期、年内序号、`outcome`、`verified`、发改委公告标题和链接、规则说明、数据来源 |
-| [`data/adjustments.ics`](data/adjustments.ics) | iCal 日历，每个窗口一个全天事件。标题区分“成品油调价窗口（公告确认调整）”“成品油调价窗口（公告确认不作调整）”“成品油调价窗口（未核对公告）”，已核对的事件带公告链接。订阅地址：`https://raw.githubusercontent.com/wyfsama/chinese-oil-adjustment/main/data/adjustments.ics` |
+| [`data/adjustments.ics`](data/adjustments.ics) | iCal 日历。窗口日写明上调、下调或不作调整，并提示 24 时前或零点后加油；调价生效另有零点提醒。仓库目前是私有的，GitHub raw 订阅地址无法公开访问，请下载该文件导入日历，或使用 `web/` 页面里的下载按钮。 |
+| [`data/price-changes.json`](data/price-changes.json) | 已核对窗口的全国汽、柴油标准品调价幅度，从发改委公告正文解析 |
+| [`data/retail-prices.json`](data/retail-prices.json) | 最近一轮已生效的 31 个省级地区 92/95 号汽油和 0 号柴油最高零售限价 |
+| [`web/`](web/) | 油价与加油时机页面：选省份后显示当前限价、下次窗口和是否值得现在加油 |
 | [`data/holidays/{year}.json`](data/holidays) | 推算窗口所用的国务院办公厅放假、调休安排 |
 | [`data/notices.json`](data/notices.json) | 已在国家发改委网站找到的成品油价格公告，用来核对窗口 |
 
@@ -113,14 +116,16 @@ import calendar from "chinese-oil-adjustment/calendar.json" with { type: "json" 
    - 找到其他调价、调控公告 → `adjusted`
    - 没找到 → `unverified`，不填写公告链接
 
-目前 2025 年 25 个窗口、2026 年截至 11 月 26 日的 23 个窗口都能和发改委公告一一对上，没有规则推算之外的公告日期。2026-12-10、2026-12-24 以及 2027 年全年的窗口是推算结果，尚未核对。
+目前 2025 年 25 个窗口、2026 年 25 个窗口都能和发改委公告一一对上，没有规则推算之外的公告日期。2027 年全年的窗口是推算结果，尚未核对。
 
 ## 自动更新
 
 ```bash
 npm run sync:ndrc -- --dry-run   # 只查看有没有新公告
 npm run sync:ndrc               # 把新找到的公告写入 data/notices.json
-npm run build:data              # 重新生成 data/calendar.json 和 data/adjustments.ics
+npm run build:data              # 重新生成 calendar.json、adjustments.ics 和 web 数据
+npm run sync:adjustments        # 解析公告正文中的上调/下调幅度
+npm run serve:web               # 本地打开油价页面，默认 http://127.0.0.1:4173
 ```
 
 `sync:ndrc` 只给已推算出的窗口补充公告，不会新增窗口。如果发改委公告日期不在推算窗口内（例如规则变化），会打印警告，需要人工核对。新一年的节假日安排发布后，把国务院办公厅通知整理成 `data/holidays/{year}.json`，即可推算该年的窗口。
@@ -134,7 +139,7 @@ npm run build:data              # 重新生成 data/calendar.json 和 data/adjus
   - [国务院办公厅关于2027年部分节假日安排的通知（国办发明电〔2026〕10号）](https://www.gov.cn/zhengce/content/202611/content_7085101.htm)
 - 调价公告：[国家发展改革委 新闻发布](https://www.ndrc.gov.cn/xwdt/xwfb/)，每个窗口的具体公告链接见 `data/calendar.json`
 
-窗口日期由 10 个工作日规则和国务院节假日安排推算，再用国家发改委公告逐个核对。
+窗口日期由 10 个工作日规则和国务院节假日安排推算，再用国家发改委公告逐个核对。最近一轮各地升价按发改委和省级价格通知整理，供查询和加油时机判断；加油站实际售价可能低于最高零售限价。
 
 ## 开发
 

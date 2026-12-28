@@ -61,10 +61,16 @@ describe("公告结果", () => {
   });
 
   it("尚未核对的窗口标为 unverified，且没有公告链接", () => {
-    const d = getWindowDetail("2026-12-10");
+    const d = getWindowDetail("2027-01-08");
     expect(d?.outcome).toBe("unverified");
     expect(d?.verified).toBe(false);
     expect(d?.notice).toBeNull();
+  });
+
+  it("已过去的 2026 年 12 月窗口已按发改委公告核对", () => {
+    expect(getWindowDetail("2026-12-10")?.outcome).toBe("unchanged");
+    expect(getWindowDetail("2026-12-24")?.outcome).toBe("adjusted");
+    expect(getWindowDetail("2026-12-24")?.notice?.url).toBe("https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html");
   });
 
   it("非窗口日没有详情", () => {

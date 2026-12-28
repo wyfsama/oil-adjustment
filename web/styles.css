@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe6;
+  --ink: #1c1915;
+  --muted: #6b6258;
+  --card: #fffaf3;
+  --line: #e4d8c8;
+  --accent: #b45309;
+  --good: #17663a;
+  --wait: #9a3412;
+  --stable: #1d4e89;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Noto Sans SC", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+main {
+  width: min(720px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0 48px;
+}
+h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.03em; }
+.eyebrow, .label, .hint, .sub, footer { color: var(--muted); }
+.eyebrow { margin: 0 0 8px; font-size: 13px; }
+.lede { margin: 0 0 20px; line-height: 1.6; }
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+label { display: grid; gap: 6px; font-size: 13px; color: var(--muted); }
+select, input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--ink);
+  background: white;
+}
+.amount { margin: 4px 0; font-size: 48px; font-weight: 700; letter-spacing: -0.04em; }
+.amount small { margin-left: 6px; font-size: 16px; font-weight: 500; color: var(--muted); }
+.advice h2 { margin: 6px 0 8px; font-size: 22px; line-height: 1.35; }
+.advice[data-action="fill-before-increase"] h2 { color: var(--wait); }
+.advice[data-action="wait-for-decrease"] h2 { color: var(--good); }
+.advice[data-action="price-stable"] h2,
+.advice[data-action="wait-for-notice"] h2 { color: var(--stable); }
+.timeline { margin: 8px 0 0; padding-left: 18px; }
+.timeline li { margin: 8px 0; line-height: 1.5; }
+.actions { margin: 12px 0; }
+.button {
+  display: inline-block;
+  background: var(--ink);
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+}
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+footer { font-size: 13px; line-height: 1.6; }
+@media (max-width: 640px) {
+  .controls { grid-template-columns: 1fr; }
+  h1 { font-size: 28px; }
+  .amount { font-size: 42px; }
+}

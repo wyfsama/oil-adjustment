@@ -65,6 +65,20 @@ export function getCalendar(): CalendarData {
   return JSON.parse(JSON.stringify(calendar)) as CalendarData;
 }
 
+export { adviseRefuel } from "./advice.js";
+export type { AdviceAction, RefuelAdvice } from "./advice.js";
+export {
+  getNationalAdjustment,
+  getRetailPrice,
+  getRetailTable,
+  listNationalAdjustments,
+  listProvinces,
+  yuanFromCents,
+} from "./prices.js";
+export type { FuelGrade, PriceChangeRecord, ProvincePrice, RetailPriceTable } from "./prices.js";
+export { parseNationalAdjustment } from "./notice-parse.js";
+export type { NationalAdjustment, PriceDirection } from "./notice-parse.js";
+
 export type {
   AdjustmentWindow,
   CalendarData,

@@ -1,0 +1,69 @@
+{
+  "asOfWindow": "2026-12-24",
+  "effectiveAt": "2026-12-25T00:00:00+08:00",
+  "note": "各地发改委公布的最高零售限价，单位为元/升。加油站可在限价以下自主定价。四川展示一价区（含成都）。本表自 2026-12-24 24 时起执行，对应国家发改委汽油每吨下调 275 元、柴油每吨下调 270 元。",
+  "nationalAverageChangeYuanPerLiter": {
+    "92": -0.22,
+    "95": -0.23,
+    "0": -0.23
+  },
+  "sources": [
+    {
+      "name": "国家发展改革委：2026年12月24日国内成品油价格调整",
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+    },
+    {
+      "name": "北京市发展和改革委员会：本市成品油价格调整",
+      "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261224_5015006.htm"
+    },
+    {
+      "name": "上海市发展和改革委员会关于车用汽、柴油价格的通知",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261225/eae2352360264713a806cbb8fdce5359.html"
+    },
+    {
+      "name": "江苏省成品油价格调整公告（苏州市发改委转载）",
+      "url": "https://fg.suzhou.gov.cn/szfgw/ggl/202612/f91f8c96d2b5431c9d5f22cbb8d2ceb3.shtml"
+    },
+    {
+      "name": "广东省发展和改革委员会：成品油价格调整",
+      "url": "https://drc.gd.gov.cn/spjg/content/post_5009415.html"
+    },
+    {
+      "name": "湖北省发展和改革委员会：成品油价格调整",
+      "url": "https://fgw.hubei.gov.cn/fbjd/zc/zcwj/gg/202612/t20261224_6153247.shtml"
+    }
+  ],
+  "provinces": [
+    { "id": "beijing", "name": "北京", "centsPerLiter": { "92": 780, "95": 830, "0": 750 }, "source": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261224_5015006.htm" },
+    { "id": "tianjin", "name": "天津", "centsPerLiter": { "92": 779, "95": 823, "0": 746 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "hebei", "name": "河北", "centsPerLiter": { "92": 779, "95": 823, "0": 746 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "shanxi", "name": "山西", "centsPerLiter": { "92": 774, "95": 836, "0": 752 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "neimenggu", "name": "内蒙古", "centsPerLiter": { "92": 780, "95": 828, "0": 731 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "liaoning", "name": "辽宁", "centsPerLiter": { "92": 786, "95": 840, "0": 735 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "jilin", "name": "吉林", "centsPerLiter": { "92": 776, "95": 837, "0": 737 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "heilongjiang", "name": "黑龙江", "centsPerLiter": { "92": 782, "95": 835, "0": 730 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "shanghai", "name": "上海", "centsPerLiter": { "92": 776, "95": 826, "0": 744 }, "source": "https://www.shanghai.gov.cn/nw17239/20261225/eae2352360264713a806cbb8fdce5359.html" },
+    { "id": "jiangsu", "name": "江苏", "centsPerLiter": { "92": 777, "95": 826, "0": 742 }, "source": "https://fg.suzhou.gov.cn/szfgw/ggl/202612/f91f8c96d2b5431c9d5f22cbb8d2ceb3.shtml" },
+    { "id": "zhejiang", "name": "浙江", "centsPerLiter": { "92": 777, "95": 826, "0": 744 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "anhui", "name": "安徽", "centsPerLiter": { "92": 775, "95": 829, "0": 749 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "fujian", "name": "福建", "centsPerLiter": { "92": 776, "95": 829, "0": 745 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "jiangxi", "name": "江西", "centsPerLiter": { "92": 776, "95": 833, "0": 750 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "shandong", "name": "山东", "centsPerLiter": { "92": 776, "95": 832, "0": 737 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "henan", "name": "河南", "centsPerLiter": { "92": 780, "95": 833, "0": 744 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "hubei", "name": "湖北", "centsPerLiter": { "92": 781, "95": 836, "0": 745 }, "source": "https://fgw.hubei.gov.cn/fbjd/zc/zcwj/gg/202612/t20261224_6153247.shtml" },
+    { "id": "hunan", "name": "湖南", "centsPerLiter": { "92": 775, "95": 823, "0": 752 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "guangdong", "name": "广东", "centsPerLiter": { "92": 782, "95": 847, "0": 746 }, "source": "https://drc.gd.gov.cn/spjg/content/post_5009415.html" },
+    { "id": "guangxi", "name": "广西", "centsPerLiter": { "92": 785, "95": 849, "0": 751 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "hainan", "name": "海南", "centsPerLiter": { "92": 891, "95": 946, "0": 754 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "chongqing", "name": "重庆", "centsPerLiter": { "92": 786, "95": 830, "0": 752 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "sichuan", "name": "四川", "centsPerLiter": { "92": 789, "95": 843, "0": 750 }, "source": "https://fgw.sc.gov.cn/sfgw/tzgg/2026/12/24/23d75da8fdd2421eb1fa1cd4fa31ad2b.shtml", "zoneNote": "一价区，含成都；其他价区限价更高" },
+    { "id": "guizhou", "name": "贵州", "centsPerLiter": { "92": 793, "95": 837, "0": 756 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "yunnan", "name": "云南", "centsPerLiter": { "92": 794, "95": 852, "0": 753 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "xizang", "name": "西藏", "centsPerLiter": { "92": 867, "95": 917, "0": 800 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "shaanxi", "name": "陕西", "centsPerLiter": { "92": 768, "95": 811, "0": 735 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "gansu", "name": "甘肃", "centsPerLiter": { "92": 779, "95": 832, "0": 736 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "qinghai", "name": "青海", "centsPerLiter": { "92": 775, "95": 831, "0": 738 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "ningxia", "name": "宁夏", "centsPerLiter": { "92": 770, "95": 813, "0": 734 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" },
+    { "id": "xinjiang", "name": "新疆", "centsPerLiter": { "92": 762, "95": 815, "0": 724 }, "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html" }
+  ]
+}

@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import { buildCalendar } from "../scripts/build-calendar";
 import { buildIcs } from "../src/ics";
 import { buildHolidayCalendar, isWorkday } from "../src/generate";
+import type { PriceChangeRecord } from "../src/prices";
 import type { CalendarData } from "../src/types";
 
 const ROOT = path.resolve(__dirname, "..");
@@ -37,28 +38,33 @@ describe("窗口推算", () => {
 
 describe("ics", () => {
   const calendar = buildCalendar();
-  const ics = buildIcs(calendar);
+  const changes = JSON.parse(readFileSync(path.join(ROOT, "data/price-changes.json"), "utf8")) as PriceChangeRecord[];
+  const ics = buildIcs(calendar, { changes });
   const unfolded = ics.replace(/\r\n /g, "");
 
   it("与 data/adjustments.ics 一致", () => {
     expect(readFileSync(path.join(ROOT, "data/adjustments.ics"), "utf8")).toBe(ics);
   });
 
-  it("每个窗口一个全天事件", () => {
-    expect(unfolded.match(/BEGIN:VEVENT/g)).toHaveLength(calendar.windows.length);
+  it("每个窗口一个全天事件，调价生效另有提醒", () => {
+    const windows = unfolded.match(/UID:oil-window-/g) ?? [];
+    expect(windows).toHaveLength(calendar.windows.length);
     expect(unfolded).toContain("DTSTART;VALUE=DATE:20260106");
+    expect(unfolded).toContain("UID:oil-effective-20261224@chinese-oil-adjustment");
+    expect(unfolded).toContain("BEGIN:VTIMEZONE");
   });
 
-  it("区分公告确认不作调整、公告确认调整、未核对", () => {
+  it("写明上调、下调、不作调整，未核对窗口不编造结果", () => {
     const event = (uid: string) => {
       const start = unfolded.indexOf(`UID:oil-window-${uid}@`);
       return unfolded.slice(start, unfolded.indexOf("END:VEVENT", start));
     };
-    expect(event("20260106")).toContain("SUMMARY:成品油调价窗口（公告确认不作调整）");
-    expect(event("20260106")).toContain("CATEGORIES:成品油调价窗口,公告确认不作调整");
-    expect(event("20260120")).toContain("SUMMARY:成品油调价窗口（公告确认调整）");
-    const unverified = event("20261210");
-    expect(unverified).toContain("SUMMARY:成品油调价窗口（未核对公告）");
+    expect(event("20260106")).toContain("SUMMARY:成品油调价：不作调整");
+    expect(event("20261210")).toContain("SUMMARY:成品油调价：不作调整");
+    expect(event("20261224")).toContain("SUMMARY:成品油调价：汽油下调275元/吨");
+    expect(event("20261224")).toContain("等到 2026-12-25 零点以后");
+    const unverified = event("20270108");
+    expect(unverified).toContain("SUMMARY:成品油调价窗口（待公告）");
     expect(unverified).not.toContain("URL:");
   });
 

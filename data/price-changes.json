@@ -1,0 +1,452 @@
+[
+  {
+    "window": "2025-01-02",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202501/t20250102_1395423.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 70,
+    "dieselYuanPerTon": 70,
+    "regulated": false,
+    "summary": "汽油每吨上调70元、柴油每吨上调70元"
+  },
+  {
+    "window": "2025-01-16",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202501/t20250116_1395727.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 340,
+    "dieselYuanPerTon": 325,
+    "regulated": false,
+    "summary": "汽油每吨上调340元、柴油每吨上调325元"
+  },
+  {
+    "window": "2025-02-06",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202502/t20250206_1396007.html",
+    "direction": "flat",
+    "gasolineYuanPerTon": 0,
+    "dieselYuanPerTon": 0,
+    "regulated": false,
+    "summary": "不作调整"
+  },
+  {
+    "window": "2025-02-19",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202502/t20250219_1396225.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -170,
+    "dieselYuanPerTon": -160,
+    "regulated": false,
+    "summary": "汽油每吨下调170元、柴油每吨下调160元"
+  },
+  {
+    "window": "2025-03-05",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202503/t20250305_1396430.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -135,
+    "dieselYuanPerTon": -130,
+    "regulated": false,
+    "summary": "汽油每吨下调135元、柴油每吨下调130元"
+  },
+  {
+    "window": "2025-03-19",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202503/t20250319_1396715.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -280,
+    "dieselYuanPerTon": -270,
+    "regulated": false,
+    "summary": "汽油每吨下调280元、柴油每吨下调270元"
+  },
+  {
+    "window": "2025-04-02",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250402_1396996.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 230,
+    "dieselYuanPerTon": 220,
+    "regulated": false,
+    "summary": "汽油每吨上调230元、柴油每吨上调220元"
+  },
+  {
+    "window": "2025-04-17",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250417_1397240.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -480,
+    "dieselYuanPerTon": -465,
+    "regulated": false,
+    "summary": "汽油每吨下调480元、柴油每吨下调465元"
+  },
+  {
+    "window": "2025-04-30",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250430_1397516.html",
+    "direction": "flat",
+    "gasolineYuanPerTon": 0,
+    "dieselYuanPerTon": 0,
+    "regulated": false,
+    "summary": "不作调整"
+  },
+  {
+    "window": "2025-05-19",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202505/t20250519_1397793.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -230,
+    "dieselYuanPerTon": -220,
+    "regulated": false,
+    "summary": "汽油每吨下调230元、柴油每吨下调220元"
+  },
+  {
+    "window": "2025-06-03",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202506/t20250603_1398198.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 65,
+    "dieselYuanPerTon": 60,
+    "regulated": false,
+    "summary": "汽油每吨上调65元、柴油每吨上调60元"
+  },
+  {
+    "window": "2025-06-17",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202506/t20250617_1398486.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 260,
+    "dieselYuanPerTon": 255,
+    "regulated": false,
+    "summary": "汽油每吨上调260元、柴油每吨上调255元"
+  },
+  {
+    "window": "2025-07-01",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250701_1398919.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 235,
+    "dieselYuanPerTon": 225,
+    "regulated": false,
+    "summary": "汽油每吨上调235元、柴油每吨上调225元"
+  },
+  {
+    "window": "2025-07-15",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250715_1399195.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -130,
+    "dieselYuanPerTon": -125,
+    "regulated": false,
+    "summary": "汽油每吨下调130元、柴油每吨下调125元"
+  },
+  {
+    "window": "2025-07-29",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250729_1399467.html",
+    "direction": "flat",
+    "gasolineYuanPerTon": 0,
+    "dieselYuanPerTon": 0,
+    "regulated": false,
+    "summary": "不作调整"
+  },
+  {
+    "window": "2025-08-12",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202508/t20250812_1399754.html",
+    "direction": "flat",
+    "gasolineYuanPerTon": 0,
+    "dieselYuanPerTon": 0,
+    "regulated": false,
+    "summary": "不作调整"
+  },
+  {
+    "window": "2025-08-26",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202508/t20250826_1400056.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -180,
+    "dieselYuanPerTon": -175,
+    "regulated": false,
+    "summary": "汽油每吨下调180元、柴油每吨下调175元"
+  },
+  {
+    "window": "2025-09-09",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202509/t20250909_1400343.html",
+    "direction": "flat",
+    "gasolineYuanPerTon": 0,
+    "dieselYuanPerTon": 0,
+    "regulated": false,
+    "summary": "不作调整"
+  },
+  {
+    "window": "2025-09-23",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202509/t20250923_1400624.html",
+    "direction": "flat",
+    "gasolineYuanPerTon": 0,
+    "dieselYuanPerTon": 0,
+    "regulated": false,
+    "summary": "不作调整"
+  },
+  {
+    "window": "2025-10-13",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202510/t20251013_1400937.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -75,
+    "dieselYuanPerTon": -70,
+    "regulated": false,
+    "summary": "汽油每吨下调75元、柴油每吨下调70元"
+  },
+  {
+    "window": "2025-10-27",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202510/t20251027_1401193.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -265,
+    "dieselYuanPerTon": -255,
+    "regulated": false,
+    "summary": "汽油每吨下调265元、柴油每吨下调255元"
+  },
+  {
+    "window": "2025-11-10",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202511/t20251110_1401464.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 125,
+    "dieselYuanPerTon": 120,
+    "regulated": false,
+    "summary": "汽油每吨上调125元、柴油每吨上调120元"
+  },
+  {
+    "window": "2025-11-24",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202511/t20251124_1401864.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -70,
+    "dieselYuanPerTon": -65,
+    "regulated": false,
+    "summary": "汽油每吨下调70元、柴油每吨下调65元"
+  },
+  {
+    "window": "2025-12-08",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251208_1402287.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -55,
+    "dieselYuanPerTon": -55,
+    "regulated": false,
+    "summary": "汽油每吨下调55元、柴油每吨下调55元"
+  },
+  {
+    "window": "2025-12-22",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251222_1402523.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -170,
+    "dieselYuanPerTon": -165,
+    "regulated": false,
+    "summary": "汽油每吨下调170元、柴油每吨下调165元"
+  },
+  {
+    "window": "2026-01-06",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202601/t20260106_1403050.html",
+    "direction": "flat",
+    "gasolineYuanPerTon": 0,
+    "dieselYuanPerTon": 0,
+    "regulated": false,
+    "summary": "不作调整"
+  },
+  {
+    "window": "2026-01-20",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202601/t20260120_1403319.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 85,
+    "dieselYuanPerTon": 85,
+    "regulated": false,
+    "summary": "汽油每吨上调85元、柴油每吨上调85元"
+  },
+  {
+    "window": "2026-02-03",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202602/t20260203_1403566.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 205,
+    "dieselYuanPerTon": 195,
+    "regulated": false,
+    "summary": "汽油每吨上调205元、柴油每吨上调195元"
+  },
+  {
+    "window": "2026-02-24",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202602/t20260224_1403852.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 175,
+    "dieselYuanPerTon": 170,
+    "regulated": false,
+    "summary": "汽油每吨上调175元、柴油每吨上调170元"
+  },
+  {
+    "window": "2026-03-09",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202603/t20260309_1404075.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 695,
+    "dieselYuanPerTon": 670,
+    "regulated": false,
+    "summary": "汽油每吨上调695元、柴油每吨上调670元"
+  },
+  {
+    "window": "2026-03-23",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202603/t20260323_1404295.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 1160,
+    "dieselYuanPerTon": 1115,
+    "regulated": false,
+    "summary": "汽油每吨上调1160元、柴油每吨上调1115元"
+  },
+  {
+    "window": "2026-04-07",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202604/t20260407_1404528.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 420,
+    "dieselYuanPerTon": 400,
+    "regulated": true,
+    "summary": "调控后汽油每吨上调420元、柴油每吨上调400元"
+  },
+  {
+    "window": "2026-04-21",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202604/t20260421_1404789.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -555,
+    "dieselYuanPerTon": -530,
+    "regulated": false,
+    "summary": "汽油每吨下调555元、柴油每吨下调530元"
+  },
+  {
+    "window": "2026-05-08",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202605/t20260508_1405100.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 320,
+    "dieselYuanPerTon": 310,
+    "regulated": false,
+    "summary": "汽油每吨上调320元、柴油每吨上调310元"
+  },
+  {
+    "window": "2026-05-21",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202605/t20260521_1405346.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 75,
+    "dieselYuanPerTon": 70,
+    "regulated": false,
+    "summary": "汽油每吨上调75元、柴油每吨上调70元"
+  },
+  {
+    "window": "2026-06-04",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202606/t20260604_1405695.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -525,
+    "dieselYuanPerTon": -505,
+    "regulated": false,
+    "summary": "汽油每吨下调525元、柴油每吨下调505元"
+  },
+  {
+    "window": "2026-06-18",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202606/t20260618_1405957.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -515,
+    "dieselYuanPerTon": -495,
+    "regulated": false,
+    "summary": "汽油每吨下调515元、柴油每吨下调495元"
+  },
+  {
+    "window": "2026-07-03",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260703_1406245.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -950,
+    "dieselYuanPerTon": -915,
+    "regulated": false,
+    "summary": "汽油每吨下调950元、柴油每吨下调915元"
+  },
+  {
+    "window": "2026-07-17",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260717_1406559.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 300,
+    "dieselYuanPerTon": 290,
+    "regulated": false,
+    "summary": "汽油每吨上调300元、柴油每吨上调290元"
+  },
+  {
+    "window": "2026-07-31",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260731_1406853.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 685,
+    "dieselYuanPerTon": 655,
+    "regulated": false,
+    "summary": "汽油每吨上调685元、柴油每吨上调655元"
+  },
+  {
+    "window": "2026-08-14",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260814_1406999.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -230,
+    "dieselYuanPerTon": -220,
+    "regulated": false,
+    "summary": "汽油每吨下调230元、柴油每吨下调220元"
+  },
+  {
+    "window": "2026-08-28",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260828_1407254.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 375,
+    "dieselYuanPerTon": 360,
+    "regulated": false,
+    "summary": "汽油每吨上调375元、柴油每吨上调360元"
+  },
+  {
+    "window": "2026-09-11",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260911_1407564.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 260,
+    "dieselYuanPerTon": 250,
+    "regulated": true,
+    "summary": "调控后汽油每吨上调260元、柴油每吨上调250元"
+  },
+  {
+    "window": "2026-09-24",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260924_1407824.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 395,
+    "dieselYuanPerTon": 385,
+    "regulated": true,
+    "summary": "调控后汽油每吨上调395元、柴油每吨上调385元"
+  },
+  {
+    "window": "2026-10-15",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202610/t20261015_1408170.html",
+    "direction": "flat",
+    "gasolineYuanPerTon": 0,
+    "dieselYuanPerTon": 0,
+    "regulated": false,
+    "summary": "不作调整"
+  },
+  {
+    "window": "2026-10-29",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202610/t20261029_1408449.html",
+    "direction": "up",
+    "gasolineYuanPerTon": 345,
+    "dieselYuanPerTon": 335,
+    "regulated": true,
+    "summary": "调控后汽油每吨上调345元、柴油每吨上调335元"
+  },
+  {
+    "window": "2026-11-12",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261112_1408795.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -645,
+    "dieselYuanPerTon": -625,
+    "regulated": false,
+    "summary": "汽油每吨下调645元、柴油每吨下调625元"
+  },
+  {
+    "window": "2026-11-26",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261126_1409082.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -440,
+    "dieselYuanPerTon": -425,
+    "regulated": false,
+    "summary": "汽油每吨下调440元、柴油每吨下调425元"
+  },
+  {
+    "window": "2026-12-10",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410525.html",
+    "direction": "flat",
+    "gasolineYuanPerTon": 0,
+    "dieselYuanPerTon": 0,
+    "regulated": false,
+    "summary": "不作调整"
+  },
+  {
+    "window": "2026-12-24",
+    "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html",
+    "direction": "down",
+    "gasolineYuanPerTon": -275,
+    "dieselYuanPerTon": -270,
+    "regulated": false,
+    "summary": "汽油每吨下调275元、柴油每吨下调270元"
+  }
+]

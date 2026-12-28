@@ -22,6 +22,12 @@ export declare function getWindowDetail(date: DateInput): AdjustmentWindow | nul
 export declare function listAdjustmentWindows(year?: number): AdjustmentWindow[];
 /** 完整的日历数据（含规则说明和数据来源）。 */
 export declare function getCalendar(): CalendarData;
+export { adviseRefuel } from "./advice.js";
+export type { AdviceAction, RefuelAdvice } from "./advice.js";
+export { getNationalAdjustment, getRetailPrice, getRetailTable, listNationalAdjustments, listProvinces, yuanFromCents, } from "./prices.js";
+export type { FuelGrade, PriceChangeRecord, ProvincePrice, RetailPriceTable } from "./prices.js";
+export { parseNationalAdjustment } from "./notice-parse.js";
+export type { NationalAdjustment, PriceDirection } from "./notice-parse.js";
 export type { AdjustmentWindow, CalendarData, CalendarSource, DateInput, NoticeRef, WindowOutcome, } from "./types.js";
 declare const _default: {
     isAdjustmentWindow: typeof isAdjustmentWindow;

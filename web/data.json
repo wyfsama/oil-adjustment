@@ -1,0 +1,1681 @@
+{
+  "calendar": {
+    "name": "中国成品油调价窗口日历",
+    "timezone": "Asia/Shanghai",
+    "rule": {
+      "name": "每 10 个工作日一个调价窗口",
+      "description": "从上一调价窗口的次日开始，按国务院办公厅公布的放假、调休安排数工作日（周末调休上班算工作日，工作日放假不算），数满 10 个工作日的那一天为下一个调价窗口。窗口日只表示调价窗口，不表示当天一定涨价或降价；是否调整以国家发改委公告为准。",
+      "workingDaysPerWindow": 10
+    },
+    "anchorPreviousWindow": "2024-12-18",
+    "coverage": {
+      "from": "2025-01-02",
+      "to": "2027-12-28",
+      "years": [
+        2025,
+        2026,
+        2027
+      ]
+    },
+    "sources": [
+      {
+        "name": "国家发展改革委关于印发《石油价格管理办法（试行）》的通知（发改价格〔2013〕624号）第六条",
+        "url": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=19805"
+      },
+      {
+        "name": "国务院办公厅关于2025年部分节假日安排的通知（国办发明电〔2024〕12号）",
+        "url": "https://www.gov.cn/zhengce/content/202411/content_6986382.htm"
+      },
+      {
+        "name": "国务院办公厅关于2026年部分节假日安排的通知（国办发明电〔2025〕7号）",
+        "url": "https://www.gov.cn/zhengce/content/202511/content_7047090.htm"
+      },
+      {
+        "name": "国务院办公厅关于2027年部分节假日安排的通知（国办发明电〔2026〕10号）",
+        "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm"
+      },
+      {
+        "name": "国家发展改革委 新闻发布",
+        "url": "https://www.ndrc.gov.cn/xwdt/xwfb/"
+      },
+      {
+        "name": "锚点窗口公告：2024年12月18日国内成品油价格按机制不作调整",
+        "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202412/t20241218_1395064.html"
+      }
+    ],
+    "windows": [
+      {
+        "date": "2025-01-02",
+        "year": 2025,
+        "round": 1,
+        "effectiveAt": "2025-01-03T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年1月2日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202501/t20250102_1395423.html"
+        }
+      },
+      {
+        "date": "2025-01-16",
+        "year": 2025,
+        "round": 2,
+        "effectiveAt": "2025-01-17T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年1月16日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202501/t20250116_1395727.html"
+        }
+      },
+      {
+        "date": "2025-02-06",
+        "year": 2025,
+        "round": 3,
+        "effectiveAt": "2025-02-07T00:00:00+08:00",
+        "outcome": "unchanged",
+        "verified": true,
+        "notice": {
+          "title": "2025年2月6日国内成品油价格按机制不作调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202502/t20250206_1396007.html"
+        }
+      },
+      {
+        "date": "2025-02-19",
+        "year": 2025,
+        "round": 4,
+        "effectiveAt": "2025-02-20T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年2月19日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202502/t20250219_1396225.html"
+        }
+      },
+      {
+        "date": "2025-03-05",
+        "year": 2025,
+        "round": 5,
+        "effectiveAt": "2025-03-06T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年3月5日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202503/t20250305_1396430.html"
+        }
+      },
+      {
+        "date": "2025-03-19",
+        "year": 2025,
+        "round": 6,
+        "effectiveAt": "2025-03-20T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年3月19日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202503/t20250319_1396715.html"
+        }
+      },
+      {
+        "date": "2025-04-02",
+        "year": 2025,
+        "round": 7,
+        "effectiveAt": "2025-04-03T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年4月2日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250402_1396996.html"
+        }
+      },
+      {
+        "date": "2025-04-17",
+        "year": 2025,
+        "round": 8,
+        "effectiveAt": "2025-04-18T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年4月17日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250417_1397240.html"
+        }
+      },
+      {
+        "date": "2025-04-30",
+        "year": 2025,
+        "round": 9,
+        "effectiveAt": "2025-05-01T00:00:00+08:00",
+        "outcome": "unchanged",
+        "verified": true,
+        "notice": {
+          "title": "2025年4月30日国内成品油价格按机制不作调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250430_1397516.html"
+        }
+      },
+      {
+        "date": "2025-05-19",
+        "year": 2025,
+        "round": 10,
+        "effectiveAt": "2025-05-20T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年5月19日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202505/t20250519_1397793.html"
+        }
+      },
+      {
+        "date": "2025-06-03",
+        "year": 2025,
+        "round": 11,
+        "effectiveAt": "2025-06-04T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年6月3日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202506/t20250603_1398198.html"
+        }
+      },
+      {
+        "date": "2025-06-17",
+        "year": 2025,
+        "round": 12,
+        "effectiveAt": "2025-06-18T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年6月17日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202506/t20250617_1398486.html"
+        }
+      },
+      {
+        "date": "2025-07-01",
+        "year": 2025,
+        "round": 13,
+        "effectiveAt": "2025-07-02T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年7月1日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250701_1398919.html"
+        }
+      },
+      {
+        "date": "2025-07-15",
+        "year": 2025,
+        "round": 14,
+        "effectiveAt": "2025-07-16T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年7月15日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250715_1399195.html"
+        }
+      },
+      {
+        "date": "2025-07-29",
+        "year": 2025,
+        "round": 15,
+        "effectiveAt": "2025-07-30T00:00:00+08:00",
+        "outcome": "unchanged",
+        "verified": true,
+        "notice": {
+          "title": "2025年7月29日国内成品油价格按机制不作调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250729_1399467.html"
+        }
+      },
+      {
+        "date": "2025-08-12",
+        "year": 2025,
+        "round": 16,
+        "effectiveAt": "2025-08-13T00:00:00+08:00",
+        "outcome": "unchanged",
+        "verified": true,
+        "notice": {
+          "title": "2025年8月12日国内成品油价格按机制不作调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202508/t20250812_1399754.html"
+        }
+      },
+      {
+        "date": "2025-08-26",
+        "year": 2025,
+        "round": 17,
+        "effectiveAt": "2025-08-27T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年8月26日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202508/t20250826_1400056.html"
+        }
+      },
+      {
+        "date": "2025-09-09",
+        "year": 2025,
+        "round": 18,
+        "effectiveAt": "2025-09-10T00:00:00+08:00",
+        "outcome": "unchanged",
+        "verified": true,
+        "notice": {
+          "title": "2025年9月9日国内成品油价格按机制不作调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202509/t20250909_1400343.html"
+        }
+      },
+      {
+        "date": "2025-09-23",
+        "year": 2025,
+        "round": 19,
+        "effectiveAt": "2025-09-24T00:00:00+08:00",
+        "outcome": "unchanged",
+        "verified": true,
+        "notice": {
+          "title": "2025年9月23日国内成品油价格按机制不作调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202509/t20250923_1400624.html"
+        }
+      },
+      {
+        "date": "2025-10-13",
+        "year": 2025,
+        "round": 20,
+        "effectiveAt": "2025-10-14T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年10月13日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202510/t20251013_1400937.html"
+        }
+      },
+      {
+        "date": "2025-10-27",
+        "year": 2025,
+        "round": 21,
+        "effectiveAt": "2025-10-28T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年10月27日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202510/t20251027_1401193.html"
+        }
+      },
+      {
+        "date": "2025-11-10",
+        "year": 2025,
+        "round": 22,
+        "effectiveAt": "2025-11-11T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年11月10日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202511/t20251110_1401464.html"
+        }
+      },
+      {
+        "date": "2025-11-24",
+        "year": 2025,
+        "round": 23,
+        "effectiveAt": "2025-11-25T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年11月24日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202511/t20251124_1401864.html"
+        }
+      },
+      {
+        "date": "2025-12-08",
+        "year": 2025,
+        "round": 24,
+        "effectiveAt": "2025-12-09T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年12月8日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251208_1402287.html"
+        }
+      },
+      {
+        "date": "2025-12-22",
+        "year": 2025,
+        "round": 25,
+        "effectiveAt": "2025-12-23T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2025年12月22日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251222_1402523.html"
+        }
+      },
+      {
+        "date": "2026-01-06",
+        "year": 2026,
+        "round": 1,
+        "effectiveAt": "2026-01-07T00:00:00+08:00",
+        "outcome": "unchanged",
+        "verified": true,
+        "notice": {
+          "title": "2026年1月6日国内成品油价格按机制不作调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202601/t20260106_1403050.html"
+        }
+      },
+      {
+        "date": "2026-01-20",
+        "year": 2026,
+        "round": 2,
+        "effectiveAt": "2026-01-21T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年1月20日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202601/t20260120_1403319.html"
+        }
+      },
+      {
+        "date": "2026-02-03",
+        "year": 2026,
+        "round": 3,
+        "effectiveAt": "2026-02-04T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年2月3日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202602/t20260203_1403566.html"
+        }
+      },
+      {
+        "date": "2026-02-24",
+        "year": 2026,
+        "round": 4,
+        "effectiveAt": "2026-02-25T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年2月24日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202602/t20260224_1403852.html"
+        }
+      },
+      {
+        "date": "2026-03-09",
+        "year": 2026,
+        "round": 5,
+        "effectiveAt": "2026-03-10T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年3月9日国内成品油价格按机制调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202603/t20260309_1404075.html"
+        }
+      },
+      {
+        "date": "2026-03-23",
+        "year": 2026,
+        "round": 6,
+        "effectiveAt": "2026-03-24T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年3月23日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202603/t20260323_1404295.html"
+        },
+        "relatedNotices": [
+          {
+            "title": "国家对成品油价格采取临时调控措施",
+            "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202603/t20260323_1404296.html"
+          }
+        ]
+      },
+      {
+        "date": "2026-04-07",
+        "year": 2026,
+        "round": 7,
+        "effectiveAt": "2026-04-08T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年4月7日国家继续实施调控，成品油价格适当调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202604/t20260407_1404528.html"
+        }
+      },
+      {
+        "date": "2026-04-21",
+        "year": 2026,
+        "round": 8,
+        "effectiveAt": "2026-04-22T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年4月21日国内成品油价格下调",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202604/t20260421_1404789.html"
+        }
+      },
+      {
+        "date": "2026-05-08",
+        "year": 2026,
+        "round": 9,
+        "effectiveAt": "2026-05-09T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年5月8日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202605/t20260508_1405100.html"
+        }
+      },
+      {
+        "date": "2026-05-21",
+        "year": 2026,
+        "round": 10,
+        "effectiveAt": "2026-05-22T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年5月21日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202605/t20260521_1405346.html"
+        }
+      },
+      {
+        "date": "2026-06-04",
+        "year": 2026,
+        "round": 11,
+        "effectiveAt": "2026-06-05T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年6月4日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202606/t20260604_1405695.html"
+        }
+      },
+      {
+        "date": "2026-06-18",
+        "year": 2026,
+        "round": 12,
+        "effectiveAt": "2026-06-19T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年6月18日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202606/t20260618_1405957.html"
+        }
+      },
+      {
+        "date": "2026-07-03",
+        "year": 2026,
+        "round": 13,
+        "effectiveAt": "2026-07-04T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年7月3日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260703_1406245.html"
+        }
+      },
+      {
+        "date": "2026-07-17",
+        "year": 2026,
+        "round": 14,
+        "effectiveAt": "2026-07-18T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年7月17日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260717_1406559.html"
+        }
+      },
+      {
+        "date": "2026-07-31",
+        "year": 2026,
+        "round": 15,
+        "effectiveAt": "2026-08-01T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年7月31日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260731_1406853.html"
+        }
+      },
+      {
+        "date": "2026-08-14",
+        "year": 2026,
+        "round": 16,
+        "effectiveAt": "2026-08-15T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年8月14日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260814_1406999.html"
+        }
+      },
+      {
+        "date": "2026-08-28",
+        "year": 2026,
+        "round": 17,
+        "effectiveAt": "2026-08-29T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年8月28日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260828_1407254.html"
+        }
+      },
+      {
+        "date": "2026-09-11",
+        "year": 2026,
+        "round": 18,
+        "effectiveAt": "2026-09-12T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年9月11日国家对成品油价格实施调控",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260911_1407564.html"
+        }
+      },
+      {
+        "date": "2026-09-24",
+        "year": 2026,
+        "round": 19,
+        "effectiveAt": "2026-09-25T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年9月24日国家继续实施调控，成品油价格适当调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260924_1407824.html"
+        }
+      },
+      {
+        "date": "2026-10-15",
+        "year": 2026,
+        "round": 20,
+        "effectiveAt": "2026-10-16T00:00:00+08:00",
+        "outcome": "unchanged",
+        "verified": true,
+        "notice": {
+          "title": "2026年10月15日国内成品油价格不作调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202610/t20261015_1408170.html"
+        }
+      },
+      {
+        "date": "2026-10-29",
+        "year": 2026,
+        "round": 21,
+        "effectiveAt": "2026-10-30T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年10月29日国家再次实施调控，成品油价格适当调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202610/t20261029_1408449.html"
+        }
+      },
+      {
+        "date": "2026-11-12",
+        "year": 2026,
+        "round": 22,
+        "effectiveAt": "2026-11-13T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年11月12日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261112_1408795.html"
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "year": 2026,
+        "round": 23,
+        "effectiveAt": "2026-11-27T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年11月26日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261126_1409082.html"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "year": 2026,
+        "round": 24,
+        "effectiveAt": "2026-12-11T00:00:00+08:00",
+        "outcome": "unchanged",
+        "verified": true,
+        "notice": {
+          "title": "2026年12月10日国内成品油价格不作调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410525.html"
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "year": 2026,
+        "round": 25,
+        "effectiveAt": "2026-12-25T00:00:00+08:00",
+        "outcome": "adjusted",
+        "verified": true,
+        "notice": {
+          "title": "2026年12月24日国内成品油价格调整",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+        }
+      },
+      {
+        "date": "2027-01-08",
+        "year": 2027,
+        "round": 1,
+        "effectiveAt": "2027-01-09T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-01-22",
+        "year": 2027,
+        "round": 2,
+        "effectiveAt": "2027-01-23T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-02-04",
+        "year": 2027,
+        "round": 3,
+        "effectiveAt": "2027-02-05T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-02-25",
+        "year": 2027,
+        "round": 4,
+        "effectiveAt": "2027-02-26T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-03-11",
+        "year": 2027,
+        "round": 5,
+        "effectiveAt": "2027-03-12T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-03-25",
+        "year": 2027,
+        "round": 6,
+        "effectiveAt": "2027-03-26T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-04-09",
+        "year": 2027,
+        "round": 7,
+        "effectiveAt": "2027-04-10T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-04-23",
+        "year": 2027,
+        "round": 8,
+        "effectiveAt": "2027-04-24T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-05-11",
+        "year": 2027,
+        "round": 9,
+        "effectiveAt": "2027-05-12T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-05-25",
+        "year": 2027,
+        "round": 10,
+        "effectiveAt": "2027-05-26T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-06-08",
+        "year": 2027,
+        "round": 11,
+        "effectiveAt": "2027-06-09T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-06-23",
+        "year": 2027,
+        "round": 12,
+        "effectiveAt": "2027-06-24T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-07-07",
+        "year": 2027,
+        "round": 13,
+        "effectiveAt": "2027-07-08T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-07-21",
+        "year": 2027,
+        "round": 14,
+        "effectiveAt": "2027-07-22T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-08-04",
+        "year": 2027,
+        "round": 15,
+        "effectiveAt": "2027-08-05T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-08-18",
+        "year": 2027,
+        "round": 16,
+        "effectiveAt": "2027-08-19T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-09-01",
+        "year": 2027,
+        "round": 17,
+        "effectiveAt": "2027-09-02T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-09-16",
+        "year": 2027,
+        "round": 18,
+        "effectiveAt": "2027-09-17T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-09-29",
+        "year": 2027,
+        "round": 19,
+        "effectiveAt": "2027-09-30T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-10-19",
+        "year": 2027,
+        "round": 20,
+        "effectiveAt": "2027-10-20T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-11-02",
+        "year": 2027,
+        "round": 21,
+        "effectiveAt": "2027-11-03T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-11-16",
+        "year": 2027,
+        "round": 22,
+        "effectiveAt": "2027-11-17T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-11-30",
+        "year": 2027,
+        "round": 23,
+        "effectiveAt": "2027-12-01T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-12-14",
+        "year": 2027,
+        "round": 24,
+        "effectiveAt": "2027-12-15T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      },
+      {
+        "date": "2027-12-28",
+        "year": 2027,
+        "round": 25,
+        "effectiveAt": "2027-12-29T00:00:00+08:00",
+        "outcome": "unverified",
+        "verified": false,
+        "notice": null
+      }
+    ]
+  },
+  "changes": [
+    {
+      "window": "2025-01-02",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202501/t20250102_1395423.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 70,
+      "dieselYuanPerTon": 70,
+      "regulated": false,
+      "summary": "汽油每吨上调70元、柴油每吨上调70元"
+    },
+    {
+      "window": "2025-01-16",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202501/t20250116_1395727.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 340,
+      "dieselYuanPerTon": 325,
+      "regulated": false,
+      "summary": "汽油每吨上调340元、柴油每吨上调325元"
+    },
+    {
+      "window": "2025-02-06",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202502/t20250206_1396007.html",
+      "direction": "flat",
+      "gasolineYuanPerTon": 0,
+      "dieselYuanPerTon": 0,
+      "regulated": false,
+      "summary": "不作调整"
+    },
+    {
+      "window": "2025-02-19",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202502/t20250219_1396225.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -170,
+      "dieselYuanPerTon": -160,
+      "regulated": false,
+      "summary": "汽油每吨下调170元、柴油每吨下调160元"
+    },
+    {
+      "window": "2025-03-05",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202503/t20250305_1396430.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -135,
+      "dieselYuanPerTon": -130,
+      "regulated": false,
+      "summary": "汽油每吨下调135元、柴油每吨下调130元"
+    },
+    {
+      "window": "2025-03-19",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202503/t20250319_1396715.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -280,
+      "dieselYuanPerTon": -270,
+      "regulated": false,
+      "summary": "汽油每吨下调280元、柴油每吨下调270元"
+    },
+    {
+      "window": "2025-04-02",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250402_1396996.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 230,
+      "dieselYuanPerTon": 220,
+      "regulated": false,
+      "summary": "汽油每吨上调230元、柴油每吨上调220元"
+    },
+    {
+      "window": "2025-04-17",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250417_1397240.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -480,
+      "dieselYuanPerTon": -465,
+      "regulated": false,
+      "summary": "汽油每吨下调480元、柴油每吨下调465元"
+    },
+    {
+      "window": "2025-04-30",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202504/t20250430_1397516.html",
+      "direction": "flat",
+      "gasolineYuanPerTon": 0,
+      "dieselYuanPerTon": 0,
+      "regulated": false,
+      "summary": "不作调整"
+    },
+    {
+      "window": "2025-05-19",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202505/t20250519_1397793.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -230,
+      "dieselYuanPerTon": -220,
+      "regulated": false,
+      "summary": "汽油每吨下调230元、柴油每吨下调220元"
+    },
+    {
+      "window": "2025-06-03",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202506/t20250603_1398198.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 65,
+      "dieselYuanPerTon": 60,
+      "regulated": false,
+      "summary": "汽油每吨上调65元、柴油每吨上调60元"
+    },
+    {
+      "window": "2025-06-17",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202506/t20250617_1398486.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 260,
+      "dieselYuanPerTon": 255,
+      "regulated": false,
+      "summary": "汽油每吨上调260元、柴油每吨上调255元"
+    },
+    {
+      "window": "2025-07-01",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250701_1398919.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 235,
+      "dieselYuanPerTon": 225,
+      "regulated": false,
+      "summary": "汽油每吨上调235元、柴油每吨上调225元"
+    },
+    {
+      "window": "2025-07-15",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250715_1399195.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -130,
+      "dieselYuanPerTon": -125,
+      "regulated": false,
+      "summary": "汽油每吨下调130元、柴油每吨下调125元"
+    },
+    {
+      "window": "2025-07-29",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202507/t20250729_1399467.html",
+      "direction": "flat",
+      "gasolineYuanPerTon": 0,
+      "dieselYuanPerTon": 0,
+      "regulated": false,
+      "summary": "不作调整"
+    },
+    {
+      "window": "2025-08-12",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202508/t20250812_1399754.html",
+      "direction": "flat",
+      "gasolineYuanPerTon": 0,
+      "dieselYuanPerTon": 0,
+      "regulated": false,
+      "summary": "不作调整"
+    },
+    {
+      "window": "2025-08-26",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202508/t20250826_1400056.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -180,
+      "dieselYuanPerTon": -175,
+      "regulated": false,
+      "summary": "汽油每吨下调180元、柴油每吨下调175元"
+    },
+    {
+      "window": "2025-09-09",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202509/t20250909_1400343.html",
+      "direction": "flat",
+      "gasolineYuanPerTon": 0,
+      "dieselYuanPerTon": 0,
+      "regulated": false,
+      "summary": "不作调整"
+    },
+    {
+      "window": "2025-09-23",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202509/t20250923_1400624.html",
+      "direction": "flat",
+      "gasolineYuanPerTon": 0,
+      "dieselYuanPerTon": 0,
+      "regulated": false,
+      "summary": "不作调整"
+    },
+    {
+      "window": "2025-10-13",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202510/t20251013_1400937.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -75,
+      "dieselYuanPerTon": -70,
+      "regulated": false,
+      "summary": "汽油每吨下调75元、柴油每吨下调70元"
+    },
+    {
+      "window": "2025-10-27",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202510/t20251027_1401193.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -265,
+      "dieselYuanPerTon": -255,
+      "regulated": false,
+      "summary": "汽油每吨下调265元、柴油每吨下调255元"
+    },
+    {
+      "window": "2025-11-10",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202511/t20251110_1401464.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 125,
+      "dieselYuanPerTon": 120,
+      "regulated": false,
+      "summary": "汽油每吨上调125元、柴油每吨上调120元"
+    },
+    {
+      "window": "2025-11-24",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202511/t20251124_1401864.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -70,
+      "dieselYuanPerTon": -65,
+      "regulated": false,
+      "summary": "汽油每吨下调70元、柴油每吨下调65元"
+    },
+    {
+      "window": "2025-12-08",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251208_1402287.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -55,
+      "dieselYuanPerTon": -55,
+      "regulated": false,
+      "summary": "汽油每吨下调55元、柴油每吨下调55元"
+    },
+    {
+      "window": "2025-12-22",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202512/t20251222_1402523.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -170,
+      "dieselYuanPerTon": -165,
+      "regulated": false,
+      "summary": "汽油每吨下调170元、柴油每吨下调165元"
+    },
+    {
+      "window": "2026-01-06",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202601/t20260106_1403050.html",
+      "direction": "flat",
+      "gasolineYuanPerTon": 0,
+      "dieselYuanPerTon": 0,
+      "regulated": false,
+      "summary": "不作调整"
+    },
+    {
+      "window": "2026-01-20",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202601/t20260120_1403319.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 85,
+      "dieselYuanPerTon": 85,
+      "regulated": false,
+      "summary": "汽油每吨上调85元、柴油每吨上调85元"
+    },
+    {
+      "window": "2026-02-03",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202602/t20260203_1403566.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 205,
+      "dieselYuanPerTon": 195,
+      "regulated": false,
+      "summary": "汽油每吨上调205元、柴油每吨上调195元"
+    },
+    {
+      "window": "2026-02-24",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202602/t20260224_1403852.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 175,
+      "dieselYuanPerTon": 170,
+      "regulated": false,
+      "summary": "汽油每吨上调175元、柴油每吨上调170元"
+    },
+    {
+      "window": "2026-03-09",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202603/t20260309_1404075.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 695,
+      "dieselYuanPerTon": 670,
+      "regulated": false,
+      "summary": "汽油每吨上调695元、柴油每吨上调670元"
+    },
+    {
+      "window": "2026-03-23",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202603/t20260323_1404295.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 1160,
+      "dieselYuanPerTon": 1115,
+      "regulated": false,
+      "summary": "汽油每吨上调1160元、柴油每吨上调1115元"
+    },
+    {
+      "window": "2026-04-07",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202604/t20260407_1404528.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 420,
+      "dieselYuanPerTon": 400,
+      "regulated": true,
+      "summary": "调控后汽油每吨上调420元、柴油每吨上调400元"
+    },
+    {
+      "window": "2026-04-21",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202604/t20260421_1404789.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -555,
+      "dieselYuanPerTon": -530,
+      "regulated": false,
+      "summary": "汽油每吨下调555元、柴油每吨下调530元"
+    },
+    {
+      "window": "2026-05-08",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202605/t20260508_1405100.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 320,
+      "dieselYuanPerTon": 310,
+      "regulated": false,
+      "summary": "汽油每吨上调320元、柴油每吨上调310元"
+    },
+    {
+      "window": "2026-05-21",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202605/t20260521_1405346.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 75,
+      "dieselYuanPerTon": 70,
+      "regulated": false,
+      "summary": "汽油每吨上调75元、柴油每吨上调70元"
+    },
+    {
+      "window": "2026-06-04",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202606/t20260604_1405695.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -525,
+      "dieselYuanPerTon": -505,
+      "regulated": false,
+      "summary": "汽油每吨下调525元、柴油每吨下调505元"
+    },
+    {
+      "window": "2026-06-18",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202606/t20260618_1405957.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -515,
+      "dieselYuanPerTon": -495,
+      "regulated": false,
+      "summary": "汽油每吨下调515元、柴油每吨下调495元"
+    },
+    {
+      "window": "2026-07-03",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260703_1406245.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -950,
+      "dieselYuanPerTon": -915,
+      "regulated": false,
+      "summary": "汽油每吨下调950元、柴油每吨下调915元"
+    },
+    {
+      "window": "2026-07-17",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260717_1406559.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 300,
+      "dieselYuanPerTon": 290,
+      "regulated": false,
+      "summary": "汽油每吨上调300元、柴油每吨上调290元"
+    },
+    {
+      "window": "2026-07-31",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202607/t20260731_1406853.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 685,
+      "dieselYuanPerTon": 655,
+      "regulated": false,
+      "summary": "汽油每吨上调685元、柴油每吨上调655元"
+    },
+    {
+      "window": "2026-08-14",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260814_1406999.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -230,
+      "dieselYuanPerTon": -220,
+      "regulated": false,
+      "summary": "汽油每吨下调230元、柴油每吨下调220元"
+    },
+    {
+      "window": "2026-08-28",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202608/t20260828_1407254.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 375,
+      "dieselYuanPerTon": 360,
+      "regulated": false,
+      "summary": "汽油每吨上调375元、柴油每吨上调360元"
+    },
+    {
+      "window": "2026-09-11",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260911_1407564.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 260,
+      "dieselYuanPerTon": 250,
+      "regulated": true,
+      "summary": "调控后汽油每吨上调260元、柴油每吨上调250元"
+    },
+    {
+      "window": "2026-09-24",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202609/t20260924_1407824.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 395,
+      "dieselYuanPerTon": 385,
+      "regulated": true,
+      "summary": "调控后汽油每吨上调395元、柴油每吨上调385元"
+    },
+    {
+      "window": "2026-10-15",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202610/t20261015_1408170.html",
+      "direction": "flat",
+      "gasolineYuanPerTon": 0,
+      "dieselYuanPerTon": 0,
+      "regulated": false,
+      "summary": "不作调整"
+    },
+    {
+      "window": "2026-10-29",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202610/t20261029_1408449.html",
+      "direction": "up",
+      "gasolineYuanPerTon": 345,
+      "dieselYuanPerTon": 335,
+      "regulated": true,
+      "summary": "调控后汽油每吨上调345元、柴油每吨上调335元"
+    },
+    {
+      "window": "2026-11-12",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261112_1408795.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -645,
+      "dieselYuanPerTon": -625,
+      "regulated": false,
+      "summary": "汽油每吨下调645元、柴油每吨下调625元"
+    },
+    {
+      "window": "2026-11-26",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261126_1409082.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -440,
+      "dieselYuanPerTon": -425,
+      "regulated": false,
+      "summary": "汽油每吨下调440元、柴油每吨下调425元"
+    },
+    {
+      "window": "2026-12-10",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261210_1410525.html",
+      "direction": "flat",
+      "gasolineYuanPerTon": 0,
+      "dieselYuanPerTon": 0,
+      "regulated": false,
+      "summary": "不作调整"
+    },
+    {
+      "window": "2026-12-24",
+      "noticeUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html",
+      "direction": "down",
+      "gasolineYuanPerTon": -275,
+      "dieselYuanPerTon": -270,
+      "regulated": false,
+      "summary": "汽油每吨下调275元、柴油每吨下调270元"
+    }
+  ],
+  "retail": {
+    "asOfWindow": "2026-12-24",
+    "effectiveAt": "2026-12-25T00:00:00+08:00",
+    "note": "各地发改委公布的最高零售限价，单位为元/升。加油站可在限价以下自主定价。四川展示一价区（含成都）。本表自 2026-12-24 24 时起执行，对应国家发改委汽油每吨下调 275 元、柴油每吨下调 270 元。",
+    "nationalAverageChangeYuanPerLiter": {
+      "0": -0.23,
+      "92": -0.22,
+      "95": -0.23
+    },
+    "sources": [
+      {
+        "name": "国家发展改革委：2026年12月24日国内成品油价格调整",
+        "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "name": "北京市发展和改革委员会：本市成品油价格调整",
+        "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261224_5015006.htm"
+      },
+      {
+        "name": "上海市发展和改革委员会关于车用汽、柴油价格的通知",
+        "url": "https://www.shanghai.gov.cn/nw17239/20261225/eae2352360264713a806cbb8fdce5359.html"
+      },
+      {
+        "name": "江苏省成品油价格调整公告（苏州市发改委转载）",
+        "url": "https://fg.suzhou.gov.cn/szfgw/ggl/202612/f91f8c96d2b5431c9d5f22cbb8d2ceb3.shtml"
+      },
+      {
+        "name": "广东省发展和改革委员会：成品油价格调整",
+        "url": "https://drc.gd.gov.cn/spjg/content/post_5009415.html"
+      },
+      {
+        "name": "湖北省发展和改革委员会：成品油价格调整",
+        "url": "https://fgw.hubei.gov.cn/fbjd/zc/zcwj/gg/202612/t20261224_6153247.shtml"
+      }
+    ],
+    "provinces": [
+      {
+        "id": "beijing",
+        "name": "北京",
+        "centsPerLiter": {
+          "0": 750,
+          "92": 780,
+          "95": 830
+        },
+        "source": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwqtwj/202612/t20261224_5015006.htm"
+      },
+      {
+        "id": "tianjin",
+        "name": "天津",
+        "centsPerLiter": {
+          "0": 746,
+          "92": 779,
+          "95": 823
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "hebei",
+        "name": "河北",
+        "centsPerLiter": {
+          "0": 746,
+          "92": 779,
+          "95": 823
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "shanxi",
+        "name": "山西",
+        "centsPerLiter": {
+          "0": 752,
+          "92": 774,
+          "95": 836
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "neimenggu",
+        "name": "内蒙古",
+        "centsPerLiter": {
+          "0": 731,
+          "92": 780,
+          "95": 828
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "liaoning",
+        "name": "辽宁",
+        "centsPerLiter": {
+          "0": 735,
+          "92": 786,
+          "95": 840
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "jilin",
+        "name": "吉林",
+        "centsPerLiter": {
+          "0": 737,
+          "92": 776,
+          "95": 837
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "heilongjiang",
+        "name": "黑龙江",
+        "centsPerLiter": {
+          "0": 730,
+          "92": 782,
+          "95": 835
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "shanghai",
+        "name": "上海",
+        "centsPerLiter": {
+          "0": 744,
+          "92": 776,
+          "95": 826
+        },
+        "source": "https://www.shanghai.gov.cn/nw17239/20261225/eae2352360264713a806cbb8fdce5359.html"
+      },
+      {
+        "id": "jiangsu",
+        "name": "江苏",
+        "centsPerLiter": {
+          "0": 742,
+          "92": 777,
+          "95": 826
+        },
+        "source": "https://fg.suzhou.gov.cn/szfgw/ggl/202612/f91f8c96d2b5431c9d5f22cbb8d2ceb3.shtml"
+      },
+      {
+        "id": "zhejiang",
+        "name": "浙江",
+        "centsPerLiter": {
+          "0": 744,
+          "92": 777,
+          "95": 826
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "anhui",
+        "name": "安徽",
+        "centsPerLiter": {
+          "0": 749,
+          "92": 775,
+          "95": 829
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "fujian",
+        "name": "福建",
+        "centsPerLiter": {
+          "0": 745,
+          "92": 776,
+          "95": 829
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "jiangxi",
+        "name": "江西",
+        "centsPerLiter": {
+          "0": 750,
+          "92": 776,
+          "95": 833
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "shandong",
+        "name": "山东",
+        "centsPerLiter": {
+          "0": 737,
+          "92": 776,
+          "95": 832
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "henan",
+        "name": "河南",
+        "centsPerLiter": {
+          "0": 744,
+          "92": 780,
+          "95": 833
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "hubei",
+        "name": "湖北",
+        "centsPerLiter": {
+          "0": 745,
+          "92": 781,
+          "95": 836
+        },
+        "source": "https://fgw.hubei.gov.cn/fbjd/zc/zcwj/gg/202612/t20261224_6153247.shtml"
+      },
+      {
+        "id": "hunan",
+        "name": "湖南",
+        "centsPerLiter": {
+          "0": 752,
+          "92": 775,
+          "95": 823
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "guangdong",
+        "name": "广东",
+        "centsPerLiter": {
+          "0": 746,
+          "92": 782,
+          "95": 847
+        },
+        "source": "https://drc.gd.gov.cn/spjg/content/post_5009415.html"
+      },
+      {
+        "id": "guangxi",
+        "name": "广西",
+        "centsPerLiter": {
+          "0": 751,
+          "92": 785,
+          "95": 849
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "hainan",
+        "name": "海南",
+        "centsPerLiter": {
+          "0": 754,
+          "92": 891,
+          "95": 946
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "chongqing",
+        "name": "重庆",
+        "centsPerLiter": {
+          "0": 752,
+          "92": 786,
+          "95": 830
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "sichuan",
+        "name": "四川",
+        "centsPerLiter": {
+          "0": 750,
+          "92": 789,
+          "95": 843
+        },
+        "source": "https://fgw.sc.gov.cn/sfgw/tzgg/2026/12/24/23d75da8fdd2421eb1fa1cd4fa31ad2b.shtml",
+        "zoneNote": "一价区，含成都；其他价区限价更高"
+      },
+      {
+        "id": "guizhou",
+        "name": "贵州",
+        "centsPerLiter": {
+          "0": 756,
+          "92": 793,
+          "95": 837
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "yunnan",
+        "name": "云南",
+        "centsPerLiter": {
+          "0": 753,
+          "92": 794,
+          "95": 852
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "xizang",
+        "name": "西藏",
+        "centsPerLiter": {
+          "0": 800,
+          "92": 867,
+          "95": 917
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "shaanxi",
+        "name": "陕西",
+        "centsPerLiter": {
+          "0": 735,
+          "92": 768,
+          "95": 811
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "gansu",
+        "name": "甘肃",
+        "centsPerLiter": {
+          "0": 736,
+          "92": 779,
+          "95": 832
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "qinghai",
+        "name": "青海",
+        "centsPerLiter": {
+          "0": 738,
+          "92": 775,
+          "95": 831
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "ningxia",
+        "name": "宁夏",
+        "centsPerLiter": {
+          "0": 734,
+          "92": 770,
+          "95": 813
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      },
+      {
+        "id": "xinjiang",
+        "name": "新疆",
+        "centsPerLiter": {
+          "0": 724,
+          "92": 762,
+          "95": 815
+        },
+        "source": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+      }
+    ]
+  }
+}
