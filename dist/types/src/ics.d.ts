@@ -6,6 +6,8 @@ export interface IcsOptions {
     changes?: readonly PriceChangeRecord[];
     /** 最近一轮已生效的各地最高零售限价。默认读取 data/retail-prices.json。 */
     retail?: RetailPriceTable;
+    /** 只写入该省最高零售限价。省略时列出全部省级地区。 */
+    provinceId?: string;
 }
 /** 把 YYYY-MM-DD 写成 2026年12月25日。 */
 export declare function formatChineseDate(iso: string): string;

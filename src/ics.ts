@@ -43,6 +43,8 @@ export interface IcsOptions {
   changes?: readonly PriceChangeRecord[];
   /** 最近一轮已生效的各地最高零售限价。默认读取 data/retail-prices.json。 */
   retail?: RetailPriceTable;
+  /** 只写入该省最高零售限价。省略时列出全部省级地区。 */
+  provinceId?: string;
 }
 
 /** 把 YYYY-MM-DD 写成 2026年12月25日。 */
@@ -63,18 +65,22 @@ function formatLiterDelta(yuanPerLiter: number): string {
   return "不作调整";
 }
 
-function currentPriceLines(retail: RetailPriceTable, nextWindowDate: string | null): string[] {
+function provincePriceLine(province: RetailPriceTable["provinces"][number]): string {
+  const zone = province.zoneNote ? `（${province.zoneNote}）` : "";
+  return `${province.name}${zone}：92号 ${yuanFromCents(province.centsPerLiter["92"])}，95号 ${yuanFromCents(province.centsPerLiter["95"])}，0号柴油 ${yuanFromCents(province.centsPerLiter["0"])}`;
+}
+
+function currentPriceLines(retail: RetailPriceTable, nextWindowDate: string | null, provinceId?: string): string[] {
   const avg = retail.nationalAverageChangeYuanPerLiter;
+  const provinces = provinceId ? retail.provinces.filter((province) => province.id === provinceId) : retail.provinces;
+  if (provinceId && provinces.length !== 1) throw new RangeError(`未知省份：${provinceId}`);
   const lines = [
     `全国平均每升：92号汽油${formatLiterDelta(avg["92"])}，95号汽油${formatLiterDelta(avg["95"])}，0号柴油${formatLiterDelta(avg["0"])}。`,
-    `现价为自${formatEffectiveTime(retail.asOfWindow)}起执行的最高零售限价，单位元/升：`,
+    provinceId
+      ? `${provinces[0]!.name}现价为自${formatEffectiveTime(retail.asOfWindow)}起执行的最高零售限价，单位元/升：`
+      : `现价为自${formatEffectiveTime(retail.asOfWindow)}起执行的最高零售限价，单位元/升：`,
   ];
-  for (const province of retail.provinces) {
-    const zone = province.zoneNote ? `（${province.zoneNote}）` : "";
-    lines.push(
-      `${province.name}${zone}：92号 ${yuanFromCents(province.centsPerLiter["92"])}，95号 ${yuanFromCents(province.centsPerLiter["95"])}，0号柴油 ${yuanFromCents(province.centsPerLiter["0"])}`,
-    );
-  }
+  for (const province of provinces) lines.push(provincePriceLine(province));
   lines.push("以上是最高零售限价，加油站实际售价可能更低。各地每升调价幅度可能与全国平均略有差别。");
   if (nextWindowDate) {
     lines.push(
@@ -110,14 +116,20 @@ export function buildIcs(calendar: CalendarData, options: IcsOptions = {}): stri
   const stamp = (options.stamp ?? "2026-12-28T00:00:00Z").replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
   const changes = new Map((options.changes ?? []).map((c) => [c.window, c]));
   const retail = options.retail ?? getRetailTable();
+  const province = options.provinceId
+    ? retail.provinces.find((item) => item.id === options.provinceId)
+    : undefined;
+  if (options.provinceId && !province) throw new RangeError(`未知省份：${options.provinceId}`);
   const nextAfterRetail = calendar.windows.find((item) => item.date > retail.asOfWindow)?.date ?? null;
+  const uidSuffix = province ? `-${province.id}` : "";
+  const calName = province ? `中国成品油调价与加油提醒（${province.name}）` : "中国成品油调价与加油提醒";
   const lines: string[] = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
     "PRODID:-//chinese-oil-adjustment//CN Oil Price Adjustment Windows//ZH",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
-    "X-WR-CALNAME:中国成品油调价与加油提醒",
+    `X-WR-CALNAME:${escapeText(calName)}`,
     "X-WR-TIMEZONE:Asia/Shanghai",
     "X-WR-CALDESC:窗口日下午公布调价结果，新价格在当天 24 时生效。上调宜在 24 时前加油，下调宜在零点后加油。具体升价以当地最高零售限价为准。",
     "REFRESH-INTERVAL;VALUE=DURATION:PT6H",
@@ -136,7 +148,10 @@ export function buildIcs(calendar: CalendarData, options: IcsOptions = {}): stri
   for (const w of calendar.windows) {
     const change = changes.get(w.date);
     const label = changeLabel(change, w.outcome);
-    const summary = w.outcome === "unverified" ? "成品油调价窗口（待公告）" : `成品油调价：${label}`;
+    let summary = w.outcome === "unverified" ? "成品油调价窗口（待公告）" : `成品油调价：${label}`;
+    if (province && w.date === retail.asOfWindow) {
+      summary = `${province.name}现价：92号 ${yuanFromCents(province.centsPerLiter["92"])}，95号 ${yuanFromCents(province.centsPerLiter["95"])}，0号柴油 ${yuanFromCents(province.centsPerLiter["0"])}`;
+    }
     const desc: string[] = [
       `${w.year} 年第 ${w.round} 个调价窗口。`,
       `新价格于 ${formatEffectiveTime(w.date)} 生效。`,
@@ -148,15 +163,16 @@ export function buildIcs(calendar: CalendarData, options: IcsOptions = {}): stri
     }
     if (w.notice) desc.push(`国家发改委公告：${w.notice.title}`);
     else desc.push("尚未找到国家发改委公告，结果待核对。");
-    if (w.date === retail.asOfWindow) desc.push(...currentPriceLines(retail, nextAfterRetail));
+    if (w.date === retail.asOfWindow) desc.push(...currentPriceLines(retail, nextAfterRetail, options.provinceId));
     else if (!w.verified) {
       desc.push(`本轮公告公布前，最高零售限价维持 ${formatEffectiveTime(retail.asOfWindow)} 起执行的现价，不预估调后价格。`);
+      if (province) desc.push(...currentPriceLines(retail, nextAfterRetail, options.provinceId));
     }
 
     const sequence = w.verified ? (change ? 3 : 2) : 1;
     lines.push(
       "BEGIN:VEVENT",
-      `UID:oil-window-${compactDate(w.date)}@chinese-oil-adjustment`,
+      `UID:oil-window-${compactDate(w.date)}${uidSuffix}@chinese-oil-adjustment`,
       `DTSTAMP:${stamp}`,
       `LAST-MODIFIED:${stamp}`,
       `SEQUENCE:${sequence}`,
@@ -177,11 +193,14 @@ export function buildIcs(calendar: CalendarData, options: IcsOptions = {}): stri
 
     if (change && change.direction !== "flat") {
       const effectiveDate = addDays(w.date, 1);
-      const effectiveSummary =
+      let effectiveSummary =
         change.direction === "up" ? "新油价已上调，此后按新价格加油" : "新油价已下调，现在加油更合适";
+      if (province && w.date === retail.asOfWindow) {
+        effectiveSummary = `${province.name}现价：92号 ${yuanFromCents(province.centsPerLiter["92"])}，95号 ${yuanFromCents(province.centsPerLiter["95"])}，0号柴油 ${yuanFromCents(province.centsPerLiter["0"])}`;
+      }
       lines.push(
         "BEGIN:VEVENT",
-        `UID:oil-effective-${compactDate(w.date)}@chinese-oil-adjustment`,
+        `UID:oil-effective-${compactDate(w.date)}${uidSuffix}@chinese-oil-adjustment`,
         `DTSTAMP:${stamp}`,
         `LAST-MODIFIED:${stamp}`,
         "SEQUENCE:2",
@@ -192,7 +211,7 @@ export function buildIcs(calendar: CalendarData, options: IcsOptions = {}): stri
           [
             `${change.summary}。`,
             `生效时间：${formatEffectiveTime(w.date)}。`,
-            ...(w.date === retail.asOfWindow ? currentPriceLines(retail, nextAfterRetail) : []),
+            ...(w.date === retail.asOfWindow ? currentPriceLines(retail, nextAfterRetail, options.provinceId) : []),
           ].join("\n"),
         )}`,
         "CATEGORIES:油价生效",

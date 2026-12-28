@@ -121,6 +121,22 @@ function render(data) {
     `<li>现在 ${view.now.stamp}（北京时间）</li>`,
     view.upcoming ? `<li>下一窗口 ${view.upcoming.date}，24 时生效</li>` : "<li>没有后续窗口</li>",
   ].join("");
+
+  const download = document.getElementById("download-ics");
+  const subscribe = document.getElementById("province-ics-url");
+  if (provinceId && view.province) {
+    const file = `./ics/${provinceId}.ics`;
+    const url = `https://raw.githubusercontent.com/wyfsama/oil-adjustment/main/data/ics/${provinceId}.ics`;
+    download.href = file;
+    download.download = `${provinceId}.ics`;
+    download.textContent = `下载${view.province.name}日历`;
+    subscribe.innerHTML = `${view.province.name}订阅地址：<a href="${url}">${url}</a>`;
+  } else {
+    download.href = "./adjustments.ics";
+    download.download = "adjustments.ics";
+    download.textContent = "下载日历文件";
+    subscribe.textContent = "选好省份后，这里显示该省的订阅地址。";
+  }
 }
 
 async function main() {

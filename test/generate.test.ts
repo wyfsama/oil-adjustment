@@ -76,10 +76,26 @@ describe("ics", () => {
     expect(unverified).not.toContain("URL:");
   });
 
+  it("省级日历只写该省现价", () => {
+    const jiangsu = buildIcs(calendar, { changes, provinceId: "jiangsu" }).replace(/\r\n /g, "");
+    expect(readFileSync(path.join(ROOT, "data/ics/jiangsu.ics"), "utf8")).toBe(
+      buildIcs(calendar, { changes, provinceId: "jiangsu" }),
+    );
+    expect(jiangsu).toContain("X-WR-CALNAME:中国成品油调价与加油提醒（江苏）");
+    expect(jiangsu).toContain("江苏：92号 7.77，95号 8.26，0号柴油 7.42");
+    expect(jiangsu).toContain("SUMMARY:江苏现价：92号 7.77，95号 8.26，0号柴油 7.42");
+    expect(jiangsu).not.toContain("北京：92号 7.80");
+    expect(jiangsu).toContain("UID:oil-effective-20261224-jiangsu@chinese-oil-adjustment");
+  });
+
   it("每行不超过 75 字节，使用 CRLF", () => {
     for (const line of ics.split("\r\n")) {
       expect(new TextEncoder().encode(line).length).toBeLessThanOrEqual(75);
     }
     expect(ics.includes("\n") && !ics.replace(/\r\n/g, "").includes("\n")).toBe(true);
+    const jiangsu = readFileSync(path.join(ROOT, "data/ics/jiangsu.ics"), "utf8");
+    for (const line of jiangsu.split("\r\n")) {
+      expect(new TextEncoder().encode(line).length).toBeLessThanOrEqual(75);
+    }
   });
 });
