@@ -62,10 +62,30 @@ describe("ics", () => {
     expect(event("20260106")).toContain("SUMMARY:成品油调价：不作调整");
     expect(event("20261210")).toContain("SUMMARY:成品油调价：不作调整");
     expect(event("20261224")).toContain("SUMMARY:成品油调价：汽油下调275元/吨");
-    expect(event("20261224")).toContain("等到 2026-12-25 零点以后");
+    expect(event("20261224")).toContain("等到 2026年12月25日 零点以后");
+    expect(event("20261224")).toContain("北京：92号 7.80，95号 8.30，0号柴油 7.50");
+    expect(unfolded).not.toContain("T00:00:00+08:00");
+    const effectiveStart = unfolded.indexOf("UID:oil-effective-20261224@");
+    const effective = unfolded.slice(effectiveStart, unfolded.indexOf("END:VEVENT", effectiveStart));
+    expect(effective).toContain("生效时间：2026年12月24日 24时（北京时间，即 2026年12月25日 0时）。");
+    expect(effective).toContain("现价为自2026年12月24日 24时");
+    expect(effective).toContain("不预估调后价格");
     const unverified = event("20270108");
     expect(unverified).toContain("SUMMARY:成品油调价窗口（待公告）");
+    expect(unverified).toContain("不预估调后价格");
     expect(unverified).not.toContain("URL:");
+  });
+
+  it("省级日历只写该省现价", () => {
+    const jiangsu = buildIcs(calendar, { changes, provinceId: "jiangsu" }).replace(/\r\n /g, "");
+    expect(readFileSync(path.join(ROOT, "data/ics/jiangsu.ics"), "utf8")).toBe(
+      buildIcs(calendar, { changes, provinceId: "jiangsu" }),
+    );
+    expect(jiangsu).toContain("X-WR-CALNAME:中国成品油调价与加油提醒（江苏）");
+    expect(jiangsu).toContain("江苏：92号 7.77，95号 8.26，0号柴油 7.42");
+    expect(jiangsu).toContain("SUMMARY:江苏现价：92号 7.77，95号 8.26，0号柴油 7.42");
+    expect(jiangsu).not.toContain("北京：92号 7.80");
+    expect(jiangsu).toContain("UID:oil-effective-20261224-jiangsu@chinese-oil-adjustment");
   });
 
   it("每行不超过 75 字节，使用 CRLF", () => {
@@ -73,5 +93,9 @@ describe("ics", () => {
       expect(new TextEncoder().encode(line).length).toBeLessThanOrEqual(75);
     }
     expect(ics.includes("\n") && !ics.replace(/\r\n/g, "").includes("\n")).toBe(true);
+    const jiangsu = readFileSync(path.join(ROOT, "data/ics/jiangsu.ics"), "utf8");
+    for (const line of jiangsu.split("\r\n")) {
+      expect(new TextEncoder().encode(line).length).toBeLessThanOrEqual(75);
+    }
   });
 });

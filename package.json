@@ -25,6 +25,7 @@
     "dist",
     "data/calendar.json",
     "data/adjustments.ics",
+    "data/ics",
     "README.md",
     "LICENSE"
   ],
