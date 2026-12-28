@@ -72,7 +72,8 @@ import { getWindowDetail } from "chinese-oil-adjustment";
 
 getWindowDetail("2026-01-06")?.outcome; // "unchanged"  公告确认不作调整
 getWindowDetail("2026-01-20")?.outcome; // "adjusted"   公告确认调整
-getWindowDetail("2026-12-10")?.outcome; // "unverified" 尚未用发改委公告核对
+getWindowDetail("2026-12-10")?.outcome; // "unchanged"  公告确认不作调整
+getWindowDetail("2027-01-08")?.outcome; // "unverified" 尚未用发改委公告核对
 getWindowDetail("2026-01-07");          // null         不是调价窗口
 ```
 
